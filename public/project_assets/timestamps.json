@@ -1,5957 +1,1342 @@
 [
   {
-    "word": "Elias",
-    "start": 0.191,
-    "end": 0.571
+    "word": "At",
+    "start": 0.231,
+    "end": 0.291
   },
   {
-    "word": "Thorn",
-    "start": 0.631,
-    "end": 0.951
+    "word": "exactly",
+    "start": 0.331,
+    "end": 0.691
   },
   {
-    "word": "was",
-    "start": 1.011,
-    "end": 1.131
+    "word": "2.13am,",
+    "start": 0.711,
+    "end": 1.772
   },
   {
-    "word": "a",
-    "start": 1.192,
-    "end": 1.212
+    "word": "Daniel",
+    "start": 1.832,
+    "end": 2.132
   },
   {
-    "word": "man",
-    "start": 1.272,
-    "end": 1.532
+    "word": "heard",
+    "start": 2.152,
+    "end": 2.332
   },
   {
-    "word": "who",
-    "start": 1.632,
-    "end": 1.752
+    "word": "three",
+    "start": 2.392,
+    "end": 2.572
   },
   {
-    "word": "made",
-    "start": 1.792,
-    "end": 1.952
+    "word": "knocks",
+    "start": 2.632,
+    "end": 2.873
+  },
+  {
+    "word": "on",
+    "start": 2.973,
+    "end": 3.033
   },
   {
     "word": "his",
-    "start": 1.992,
-    "end": 2.092
+    "start": 3.053,
+    "end": 3.133
   },
   {
-    "word": "living",
-    "start": 2.152,
-    "end": 2.432
-  },
-  {
-    "word": "by",
-    "start": 2.532,
-    "end": 2.652
-  },
-  {
-    "word": "cataloging",
-    "start": 2.712,
-    "end": 3.312
-  },
-  {
-    "word": "the",
-    "start": 3.373,
+    "word": "bedroom",
+    "start": 3.193,
     "end": 3.473
   },
   {
-    "word": "discarded",
-    "start": 3.493,
-    "end": 3.953
+    "word": "window.",
+    "start": 3.513,
+    "end": 3.753
   },
   {
-    "word": "memories",
-    "start": 3.993,
-    "end": 4.373
+    "word": "Knock,",
+    "start": 4.193,
+    "end": 4.434
   },
   {
-    "word": "of",
-    "start": 4.453,
-    "end": 4.513
+    "word": "knock,",
+    "start": 4.874,
+    "end": 5.114
   },
   {
-    "word": "the",
-    "start": 4.553,
-    "end": 4.613
+    "word": "knock.",
+    "start": 5.554,
+    "end": 5.794
   },
   {
-    "word": "forgotten.",
-    "start": 4.653,
-    "end": 5.053
+    "word": "He",
+    "start": 6.215,
+    "end": 6.295
+  },
+  {
+    "word": "froze.",
+    "start": 6.335,
+    "end": 6.635
   },
   {
     "word": "His",
-    "start": 5.513,
-    "end": 5.634
+    "start": 7.115,
+    "end": 7.215
   },
   {
-    "word": "basement",
-    "start": 5.694,
-    "end": 6.054
-  },
-  {
-    "word": "office",
-    "start": 6.114,
-    "end": 6.374
+    "word": "bedroom",
+    "start": 7.255,
+    "end": 7.555
   },
   {
     "word": "was",
-    "start": 6.414,
-    "end": 6.534
+    "start": 7.615,
+    "end": 7.715
   },
   {
-    "word": "a",
-    "start": 6.574,
-    "end": 6.614
+    "word": "on",
+    "start": 7.775,
+    "end": 7.835
   },
   {
-    "word": "labyrinth",
-    "start": 6.674,
-    "end": 7.074
+    "word": "the",
+    "start": 7.875,
+    "end": 7.956
   },
   {
-    "word": "of",
-    "start": 7.114,
-    "end": 7.174
+    "word": "third",
+    "start": 7.976,
+    "end": 8.176
   },
   {
-    "word": "filing",
-    "start": 7.234,
-    "end": 7.554
-  },
-  {
-    "word": "cabinets.",
-    "start": 7.574,
-    "end": 7.995
-  },
-  {
-    "word": "Each",
-    "start": 8.635,
-    "end": 8.795
-  },
-  {
-    "word": "drawer",
-    "start": 8.875,
-    "end": 9.175
-  },
-  {
-    "word": "packed",
-    "start": 9.235,
-    "end": 9.475
-  },
-  {
-    "word": "with",
-    "start": 9.495,
-    "end": 9.615
-  },
-  {
-    "word": "audio",
-    "start": 9.675,
-    "end": 9.935
-  },
-  {
-    "word": "tapes,",
-    "start": 9.975,
-    "end": 10.256
-  },
-  {
-    "word": "handwritten",
-    "start": 10.896,
-    "end": 11.316
-  },
-  {
-    "word": "letters,",
-    "start": 11.356,
-    "end": 11.656
-  },
-  {
-    "word": "and",
-    "start": 12.116,
-    "end": 12.217
-  },
-  {
-    "word": "polaroids",
-    "start": 12.257,
-    "end": 12.797
-  },
-  {
-    "word": "that",
-    "start": 12.817,
-    "end": 12.937
-  },
-  {
-    "word": "had",
-    "start": 12.977,
-    "end": 13.117
-  },
-  {
-    "word": "no",
-    "start": 13.197,
-    "end": 13.337
-  },
-  {
-    "word": "owner.",
-    "start": 13.457,
-    "end": 13.657
+    "word": "floor.",
+    "start": 8.216,
+    "end": 8.456
   },
   {
     "word": "He",
-    "start": 14.157,
-    "end": 14.277
+    "start": 8.876,
+    "end": 8.956
   },
   {
-    "word": "worked",
-    "start": 14.337,
-    "end": 14.558
+    "word": "slowly",
+    "start": 8.996,
+    "end": 9.296
   },
   {
-    "word": "for",
-    "start": 14.598,
-    "end": 14.738
+    "word": "sat",
+    "start": 9.336,
+    "end": 9.516
   },
   {
-    "word": "an",
-    "start": 14.758,
-    "end": 14.818
-  },
-  {
-    "word": "agency",
-    "start": 14.898,
-    "end": 15.338
-  },
-  {
-    "word": "that",
-    "start": 15.378,
-    "end": 15.518
-  },
-  {
-    "word": "specialized",
-    "start": 15.578,
-    "end": 16.178
-  },
-  {
-    "word": "in",
-    "start": 16.238,
-    "end": 16.298
-  },
-  {
-    "word": "the",
-    "start": 16.318,
-    "end": 16.398
-  },
-  {
-    "word": "quiet",
-    "start": 16.438,
-    "end": 16.739
-  },
-  {
-    "word": "disposal",
-    "start": 16.779,
-    "end": 17.259
-  },
-  {
-    "word": "of",
-    "start": 17.279,
-    "end": 17.339
-  },
-  {
-    "word": "estates",
-    "start": 17.399,
-    "end": 17.759
-  },
-  {
-    "word": "belonging",
-    "start": 17.859,
-    "end": 18.259
-  },
-  {
-    "word": "to",
-    "start": 18.279,
-    "end": 18.339
-  },
-  {
-    "word": "people",
-    "start": 18.379,
-    "end": 18.619
-  },
-  {
-    "word": "who",
-    "start": 18.659,
-    "end": 18.759
-  },
-  {
-    "word": "had",
-    "start": 18.799,
-    "end": 18.9
-  },
-  {
-    "word": "died",
-    "start": 18.94,
-    "end": 19.2
-  },
-  {
-    "word": "without",
-    "start": 19.24,
-    "end": 19.5
-  },
-  {
-    "word": "kin.",
-    "start": 19.54,
-    "end": 19.74
-  },
-  {
-    "word": "The",
-    "start": 20.2,
-    "end": 20.3
-  },
-  {
-    "word": "air",
-    "start": 20.42,
-    "end": 20.52
-  },
-  {
-    "word": "in",
-    "start": 20.56,
-    "end": 20.62
-  },
-  {
-    "word": "the",
-    "start": 20.64,
-    "end": 20.7
-  },
-  {
-    "word": "basement",
-    "start": 20.74,
-    "end": 21.14
-  },
-  {
-    "word": "always",
-    "start": 21.26,
-    "end": 21.521
-  },
-  {
-    "word": "tasted",
-    "start": 21.581,
-    "end": 21.921
-  },
-  {
-    "word": "of",
-    "start": 21.941,
-    "end": 22.001
-  },
-  {
-    "word": "ozone",
-    "start": 22.121,
-    "end": 22.481
+    "word": "up",
+    "start": 9.576,
+    "end": 9.636
   },
   {
     "word": "and",
-    "start": 22.561,
-    "end": 22.641
+    "start": 9.717,
+    "end": 9.797
   },
   {
-    "word": "decaying",
-    "start": 22.681,
-    "end": 23.021
-  },
-  {
-    "word": "paper,",
-    "start": 23.061,
-    "end": 23.401
-  },
-  {
-    "word": "a",
-    "start": 24.022,
-    "end": 24.062
-  },
-  {
-    "word": "scent",
-    "start": 24.082,
-    "end": 24.322
-  },
-  {
-    "word": "that",
-    "start": 24.362,
-    "end": 24.482
-  },
-  {
-    "word": "clung",
-    "start": 24.542,
-    "end": 24.802
-  },
-  {
-    "word": "to",
-    "start": 24.862,
-    "end": 24.942
-  },
-  {
-    "word": "his",
-    "start": 24.982,
-    "end": 25.082
-  },
-  {
-    "word": "sweaters",
-    "start": 25.122,
-    "end": 25.482
-  },
-  {
-    "word": "like",
-    "start": 25.542,
-    "end": 25.682
-  },
-  {
-    "word": "a",
-    "start": 25.722,
-    "end": 25.762
-  },
-  {
-    "word": "shroud.",
-    "start": 25.802,
-    "end": 26.182
-  },
-  {
-    "word": "He",
-    "start": 26.843,
-    "end": 26.943
-  },
-  {
-    "word": "enjoyed",
-    "start": 27.003,
-    "end": 27.383
-  },
-  {
-    "word": "the",
-    "start": 27.403,
-    "end": 27.483
-  },
-  {
-    "word": "silence",
-    "start": 27.543,
-    "end": 27.923
-  },
-  {
-    "word": "of",
-    "start": 27.943,
-    "end": 28.003
-  },
-  {
-    "word": "his",
-    "start": 28.043,
-    "end": 28.143
-  },
-  {
-    "word": "work,",
-    "start": 28.183,
-    "end": 28.423
-  },
-  {
-    "word": "finding",
-    "start": 29.043,
-    "end": 29.364
-  },
-  {
-    "word": "a",
-    "start": 29.404,
-    "end": 29.444
-  },
-  {
-    "word": "strange",
-    "start": 29.484,
-    "end": 29.844
-  },
-  {
-    "word": "comfort",
-    "start": 29.904,
-    "end": 30.284
-  },
-  {
-    "word": "in",
-    "start": 30.344,
-    "end": 30.404
-  },
-  {
-    "word": "the",
-    "start": 30.424,
-    "end": 30.504
-  },
-  {
-    "word": "fact",
-    "start": 30.564,
-    "end": 30.824
-  },
-  {
-    "word": "that",
-    "start": 30.904,
-    "end": 31.024
-  },
-  {
-    "word": "the",
-    "start": 31.064,
-    "end": 31.144
-  },
-  {
-    "word": "dead",
-    "start": 31.184,
-    "end": 31.424
-  },
-  {
-    "word": "could",
-    "start": 31.484,
-    "end": 31.624
-  },
-  {
-    "word": "no",
-    "start": 31.684,
-    "end": 31.785
-  },
-  {
-    "word": "longer",
-    "start": 31.825,
-    "end": 32.085
-  },
-  {
-    "word": "demand",
-    "start": 32.145,
-    "end": 32.485
-  },
-  {
-    "word": "anything",
-    "start": 32.625,
-    "end": 32.925
-  },
-  {
-    "word": "from",
-    "start": 32.965,
-    "end": 33.085
-  },
-  {
-    "word": "him.",
-    "start": 33.125,
-    "end": 33.265
-  },
-  {
-    "word": "One",
-    "start": 33.825,
-    "end": 33.925
-  },
-  {
-    "word": "rainy",
-    "start": 33.965,
-    "end": 34.225
-  },
-  {
-    "word": "Tuesday,",
-    "start": 34.265,
-    "end": 34.686
-  },
-  {
-    "word": "a",
-    "start": 35.146,
-    "end": 35.186
-  },
-  {
-    "word": "new",
-    "start": 35.226,
-    "end": 35.366
-  },
-  {
-    "word": "box",
-    "start": 35.406,
-    "end": 35.666
-  },
-  {
-    "word": "arrived",
-    "start": 35.706,
-    "end": 36.066
-  },
-  {
-    "word": "from",
-    "start": 36.086,
-    "end": 36.206
-  },
-  {
-    "word": "a",
-    "start": 36.246,
-    "end": 36.286
-  },
-  {
-    "word": "property",
-    "start": 36.326,
-    "end": 36.746
-  },
-  {
-    "word": "in",
-    "start": 36.826,
-    "end": 36.886
-  },
-  {
-    "word": "the",
-    "start": 36.906,
-    "end": 36.987
-  },
-  {
-    "word": "Blackwood",
-    "start": 37.027,
-    "end": 37.387
-  },
-  {
-    "word": "District.",
-    "start": 37.407,
-    "end": 37.767
-  },
-  {
-    "word": "a",
-    "start": 38.387,
-    "end": 38.407
-  },
-  {
-    "word": "place",
-    "start": 38.447,
-    "end": 38.708
-  },
-  {
-    "word": "known",
-    "start": 38.788,
-    "end": 39.028
-  },
-  {
-    "word": "for",
-    "start": 39.068,
-    "end": 39.168
-  },
-  {
-    "word": "its",
-    "start": 39.208,
-    "end": 39.308
-  },
-  {
-    "word": "rotting",
-    "start": 39.388,
-    "end": 39.669
-  },
-  {
-    "word": "Victorian",
-    "start": 39.709,
-    "end": 40.189
-  },
-  {
-    "word": "mansions.",
-    "start": 40.209,
-    "end": 40.61
-  },
-  {
-    "word": "The",
-    "start": 41.11,
-    "end": 41.191
-  },
-  {
-    "word": "box",
-    "start": 41.211,
-    "end": 41.471
-  },
-  {
-    "word": "was",
-    "start": 41.511,
-    "end": 41.631
-  },
-  {
-    "word": "heavy,",
-    "start": 41.691,
-    "end": 41.971
-  },
-  {
-    "word": "bound",
-    "start": 42.572,
-    "end": 42.853
-  },
-  {
-    "word": "in",
-    "start": 42.913,
-    "end": 42.993
-  },
-  {
-    "word": "thick,",
-    "start": 43.073,
-    "end": 43.293
-  },
-  {
-    "word": "industrial-grade",
-    "start": 43.814,
-    "end": 44.595
-  },
-  {
-    "word": "twine",
-    "start": 44.655,
-    "end": 44.995
-  },
-  {
-    "word": "that",
-    "start": 45.035,
-    "end": 45.155
-  },
-  {
-    "word": "cut",
-    "start": 45.195,
-    "end": 45.396
-  },
-  {
-    "word": "into",
-    "start": 45.456,
-    "end": 45.636
-  },
-  {
-    "word": "his",
-    "start": 45.656,
-    "end": 45.756
-  },
-  {
-    "word": "calloused",
-    "start": 45.796,
-    "end": 46.137
-  },
-  {
-    "word": "palms",
-    "start": 46.177,
-    "end": 46.497
-  },
-  {
-    "word": "as",
-    "start": 46.637,
-    "end": 46.717
-  },
-  {
-    "word": "he",
-    "start": 46.737,
-    "end": 46.817
-  },
-  {
-    "word": "pulled",
-    "start": 46.877,
-    "end": 47.098
-  },
-  {
-    "word": "it",
-    "start": 47.118,
-    "end": 47.178
-  },
-  {
-    "word": "onto",
-    "start": 47.258,
-    "end": 47.438
-  },
-  {
-    "word": "his",
-    "start": 47.478,
-    "end": 47.578
-  },
-  {
-    "word": "desk.",
-    "start": 47.618,
-    "end": 47.899
-  },
-  {
-    "word": "Inside,",
-    "start": 48.399,
-    "end": 48.84
-  },
-  {
-    "word": "he",
-    "start": 49.24,
-    "end": 49.32
-  },
-  {
-    "word": "found",
-    "start": 49.381,
-    "end": 49.581
-  },
-  {
-    "word": "a",
-    "start": 49.621,
-    "end": 49.661
-  },
-  {
-    "word": "single",
-    "start": 49.721,
-    "end": 50.061
-  },
-  {
-    "word": "ornate",
-    "start": 50.242,
-    "end": 50.562
-  },
-  {
-    "word": "wooden",
-    "start": 50.622,
-    "end": 50.882
-  },
-  {
-    "word": "box",
-    "start": 50.922,
-    "end": 51.223
-  },
-  {
-    "word": "carved",
-    "start": 51.303,
-    "end": 51.623
-  },
-  {
-    "word": "with",
-    "start": 51.683,
-    "end": 51.803
-  },
-  {
-    "word": "symbols",
-    "start": 51.864,
-    "end": 52.204
-  },
-  {
-    "word": "that",
-    "start": 52.264,
-    "end": 52.404
-  },
-  {
-    "word": "looked",
-    "start": 52.424,
-    "end": 52.625
-  },
-  {
-    "word": "uncomfortably",
-    "start": 52.725,
-    "end": 53.365
-  },
-  {
-    "word": "like",
-    "start": 53.446,
-    "end": 53.586
-  },
-  {
-    "word": "weeping",
-    "start": 53.646,
-    "end": 53.926
-  },
-  {
-    "word": "eyes.",
-    "start": 54.066,
-    "end": 54.246
-  },
-  {
-    "word": "When",
-    "start": 54.747,
-    "end": 54.847
-  },
-  {
-    "word": "he",
-    "start": 54.867,
-    "end": 54.947
-  },
-  {
-    "word": "pried",
-    "start": 54.987,
-    "end": 55.288
-  },
-  {
-    "word": "the",
-    "start": 55.308,
-    "end": 55.388
-  },
-  {
-    "word": "lid",
-    "start": 55.428,
-    "end": 55.568
-  },
-  {
-    "word": "open,",
-    "start": 55.628,
-    "end": 55.828
-  },
-  {
-    "word": "He",
-    "start": 56.409,
-    "end": 56.489
-  },
-  {
-    "word": "did",
-    "start": 56.529,
-    "end": 56.629
-  },
-  {
-    "word": "not",
-    "start": 56.689,
-    "end": 56.809
-  },
-  {
-    "word": "find",
-    "start": 56.869,
-    "end": 57.11
-  },
-  {
-    "word": "jewelry",
-    "start": 57.15,
-    "end": 57.53
-  },
-  {
-    "word": "or",
-    "start": 57.57,
-    "end": 57.65
-  },
-  {
-    "word": "deeds,",
-    "start": 57.69,
-    "end": 57.99
-  },
-  {
-    "word": "but",
-    "start": 58.591,
-    "end": 58.711
-  },
-  {
-    "word": "a",
-    "start": 58.731,
-    "end": 58.771
-  },
-  {
-    "word": "collection",
-    "start": 58.811,
-    "end": 59.212
-  },
-  {
-    "word": "of",
-    "start": 59.232,
-    "end": 59.292
-  },
-  {
-    "word": "small,",
-    "start": 59.392,
-    "end": 59.752
-  },
-  {
-    "word": "glass",
-    "start": 60.212,
-    "end": 60.533
-  },
-  {
-    "word": "vials",
-    "start": 60.573,
-    "end": 60.953
-  },
-  {
-    "word": "filled",
-    "start": 61.033,
-    "end": 61.293
-  },
-  {
-    "word": "with",
-    "start": 61.333,
-    "end": 61.453
-  },
-  {
-    "word": "a",
-    "start": 61.474,
-    "end": 61.514
-  },
-  {
-    "word": "shimmering",
-    "start": 61.574,
-    "end": 61.954
-  },
-  {
-    "word": "silver",
-    "start": 62.294,
-    "end": 62.594
-  },
-  {
-    "word": "liquid.",
-    "start": 62.635,
-    "end": 62.955
-  },
-  {
-    "word": "Each",
-    "start": 63.415,
-    "end": 63.575
-  },
-  {
-    "word": "vial",
-    "start": 63.635,
-    "end": 63.936
-  },
-  {
-    "word": "was",
-    "start": 63.996,
-    "end": 64.116
-  },
-  {
-    "word": "meticulously",
-    "start": 64.176,
-    "end": 64.756
-  },
-  {
-    "word": "labeled",
-    "start": 64.816,
-    "end": 65.137
-  },
-  {
-    "word": "with",
-    "start": 65.177,
-    "end": 65.277
-  },
-  {
-    "word": "a",
-    "start": 65.317,
-    "end": 65.337
-  },
-  {
-    "word": "date",
-    "start": 65.397,
-    "end": 65.617
-  },
-  {
-    "word": "and",
-    "start": 65.717,
-    "end": 65.797
-  },
-  {
-    "word": "a",
-    "start": 65.837,
-    "end": 65.857
-  },
-  {
-    "word": "name,",
-    "start": 65.917,
-    "end": 66.178
-  },
-  {
-    "word": "though",
-    "start": 66.618,
-    "end": 66.778
-  },
-  {
-    "word": "the",
-    "start": 66.798,
-    "end": 66.878
-  },
-  {
-    "word": "names",
-    "start": 66.918,
-    "end": 67.138
-  },
-  {
-    "word": "were",
-    "start": 67.198,
-    "end": 67.319
-  },
-  {
-    "word": "written",
-    "start": 67.359,
-    "end": 67.599
-  },
-  {
-    "word": "in",
-    "start": 67.639,
-    "end": 67.719
-  },
-  {
-    "word": "a",
-    "start": 67.759,
-    "end": 67.779
-  },
-  {
-    "word": "script",
-    "start": 67.839,
-    "end": 68.159
-  },
-  {
-    "word": "that",
-    "start": 68.259,
-    "end": 68.38
-  },
-  {
-    "word": "seemed",
-    "start": 68.44,
-    "end": 68.66
-  },
-  {
-    "word": "to",
-    "start": 68.68,
-    "end": 68.76
-  },
-  {
-    "word": "shift",
-    "start": 68.82,
-    "end": 69.08
-  },
-  {
-    "word": "when",
-    "start": 69.14,
-    "end": 69.26
-  },
-  {
-    "word": "he",
-    "start": 69.3,
-    "end": 69.36
-  },
-  {
-    "word": "looked",
-    "start": 69.38,
-    "end": 69.581
+    "word": "stared",
+    "start": 9.857,
+    "end": 10.057
   },
   {
     "word": "at",
-    "start": 69.601,
-    "end": 69.681
+    "start": 10.077,
+    "end": 10.137
   },
   {
-    "word": "it",
-    "start": 69.721,
-    "end": 69.781
-  },
-  {
-    "word": "directly.",
-    "start": 69.821,
-    "end": 70.241
-  },
-  {
-    "word": "Elias",
-    "start": 70.742,
-    "end": 71.162
-  },
-  {
-    "word": "picked",
-    "start": 71.242,
-    "end": 71.442
-  },
-  {
-    "word": "up",
-    "start": 71.482,
-    "end": 71.562
-  },
-  {
-    "word": "the",
-    "start": 71.622,
-    "end": 71.702
-  },
-  {
-    "word": "oldest",
-    "start": 71.803,
-    "end": 72.063
-  },
-  {
-    "word": "vial,",
-    "start": 72.103,
-    "end": 72.443
-  },
-  {
-    "word": "dated",
-    "start": 72.964,
-    "end": 73.244
-  },
-  {
-    "word": "forty",
-    "start": 73.304,
-    "end": 73.564
-  },
-  {
-    "word": "years",
-    "start": 73.584,
-    "end": 73.784
-  },
-  {
-    "word": "prior,",
-    "start": 73.844,
-    "end": 74.185
-  },
-  {
-    "word": "and",
-    "start": 74.685,
-    "end": 74.785
-  },
-  {
-    "word": "felt",
-    "start": 74.825,
-    "end": 75.005
-  },
-  {
-    "word": "a",
-    "start": 75.065,
-    "end": 75.085
-  },
-  {
-    "word": "sudden",
-    "start": 75.145,
-    "end": 75.446
-  },
-  {
-    "word": "sharp",
-    "start": 75.586,
-    "end": 75.866
-  },
-  {
-    "word": "chill",
-    "start": 75.946,
-    "end": 76.206
-  },
-  {
-    "word": "crawl",
-    "start": 76.286,
-    "end": 76.547
-  },
-  {
-    "word": "up",
-    "start": 76.607,
-    "end": 76.667
-  },
-  {
-    "word": "his",
-    "start": 76.707,
-    "end": 76.807
-  },
-  {
-    "word": "spine.",
-    "start": 76.827,
-    "end": 77.187
-  },
-  {
-    "word": "He",
-    "start": 77.788,
-    "end": 77.908
-  },
-  {
-    "word": "held",
-    "start": 77.948,
-    "end": 78.128
-  },
-  {
-    "word": "it",
-    "start": 78.168,
-    "end": 78.228
-  },
-  {
-    "word": "up",
-    "start": 78.288,
-    "end": 78.368
-  },
-  {
-    "word": "to",
-    "start": 78.428,
-    "end": 78.528
-  },
-  {
-    "word": "the",
-    "start": 78.548,
-    "end": 78.628
-  },
-  {
-    "word": "flickering",
-    "start": 78.668,
-    "end": 79.069
-  },
-  {
-    "word": "fluorescent",
-    "start": 79.129,
-    "end": 79.609
-  },
-  {
-    "word": "light,",
-    "start": 79.649,
-    "end": 79.87
-  },
-  {
-    "word": "watching",
-    "start": 80.51,
-    "end": 80.911
-  },
-  {
-    "word": "as",
-    "start": 80.991,
-    "end": 81.051
-  },
-  {
-    "word": "the",
-    "start": 81.091,
-    "end": 81.191
-  },
-  {
-    "word": "silver",
-    "start": 81.251,
-    "end": 81.572
-  },
-  {
-    "word": "liquid",
-    "start": 81.612,
-    "end": 81.892
-  },
-  {
-    "word": "swirled",
-    "start": 81.932,
-    "end": 82.313
-  },
-  {
-    "word": "with",
-    "start": 82.393,
-    "end": 82.533
-  },
-  {
-    "word": "a",
-    "start": 82.573,
-    "end": 82.613
-  },
-  {
-    "word": "rhythmic",
-    "start": 82.653,
-    "end": 83.034
-  },
-  {
-    "word": "pulsing",
-    "start": 83.514,
-    "end": 83.875
-  },
-  {
-    "word": "motion.",
-    "start": 83.915,
-    "end": 84.255
-  },
-  {
-    "word": "It",
-    "start": 84.716,
-    "end": 84.776
-  },
-  {
-    "word": "looked",
-    "start": 84.796,
-    "end": 84.996
-  },
-  {
-    "word": "less",
-    "start": 85.036,
-    "end": 85.257
-  },
-  {
-    "word": "like",
-    "start": 85.317,
-    "end": 85.457
-  },
-  {
-    "word": "a",
-    "start": 85.497,
-    "end": 85.517
-  },
-  {
-    "word": "liquid",
-    "start": 85.577,
-    "end": 85.878
-  },
-  {
-    "word": "and",
-    "start": 85.958,
-    "end": 86.058
-  },
-  {
-    "word": "more",
-    "start": 86.098,
-    "end": 86.338
-  },
-  {
-    "word": "like",
-    "start": 86.398,
-    "end": 86.539
-  },
-  {
-    "word": "a",
-    "start": 86.579,
-    "end": 86.619
-  },
-  {
-    "word": "captured",
-    "start": 86.679,
-    "end": 87.039
-  },
-  {
-    "word": "breath,",
-    "start": 87.079,
-    "end": 87.32
-  },
-  {
-    "word": "trapped",
-    "start": 87.96,
-    "end": 88.261
-  },
-  {
-    "word": "in",
-    "start": 88.301,
-    "end": 88.361
-  },
-  {
-    "word": "the",
-    "start": 88.381,
-    "end": 88.461
-  },
-  {
-    "word": "fragile",
-    "start": 88.521,
-    "end": 88.862
-  },
-  {
-    "word": "glass",
-    "start": 88.902,
-    "end": 89.162
-  },
-  {
-    "word": "container.",
-    "start": 89.202,
-    "end": 89.623
-  },
-  {
-    "word": "As",
-    "start": 90.083,
-    "end": 90.164
-  },
-  {
-    "word": "he",
-    "start": 90.204,
-    "end": 90.284
-  },
-  {
-    "word": "stared,",
-    "start": 90.344,
-    "end": 90.704
-  },
-  {
-    "word": "a",
-    "start": 91.225,
-    "end": 91.265
-  },
-  {
-    "word": "whisper",
-    "start": 91.305,
-    "end": 91.646
-  },
-  {
-    "word": "filled",
-    "start": 91.706,
-    "end": 91.946
-  },
-  {
-    "word": "the",
-    "start": 91.966,
-    "end": 92.046
-  },
-  {
-    "word": "room,",
-    "start": 92.086,
-    "end": 92.307
-  },
-  {
-    "word": "faint",
-    "start": 92.907,
-    "end": 93.188
-  },
-  {
-    "word": "as",
-    "start": 93.268,
-    "end": 93.348
-  },
-  {
-    "word": "the",
-    "start": 93.388,
-    "end": 93.468
-  },
-  {
-    "word": "rustle",
-    "start": 93.528,
-    "end": 93.849
-  },
-  {
-    "word": "of",
-    "start": 93.869,
-    "end": 93.929
-  },
-  {
-    "word": "dry",
-    "start": 93.989,
-    "end": 94.249
-  },
-  {
-    "word": "leaves",
-    "start": 94.289,
-    "end": 94.59
-  },
-  {
-    "word": "against",
-    "start": 94.67,
-    "end": 94.93
-  },
-  {
-    "word": "a",
-    "start": 94.99,
-    "end": 95.01
-  },
-  {
-    "word": "window",
-    "start": 95.05,
-    "end": 95.291
-  },
-  {
-    "word": "pane.",
-    "start": 95.331,
-    "end": 95.551
-  },
-  {
-    "word": "He",
-    "start": 96.372,
-    "end": 96.452
-  },
-  {
-    "word": "dropped",
-    "start": 96.512,
-    "end": 96.812
-  },
-  {
-    "word": "the",
-    "start": 96.873,
-    "end": 96.953
-  },
-  {
-    "word": "vile,",
-    "start": 96.993,
-    "end": 97.313
-  },
-  {
-    "word": "but",
-    "start": 97.713,
-    "end": 97.833
-  },
-  {
-    "word": "it",
-    "start": 97.853,
-    "end": 97.913
-  },
-  {
-    "word": "did",
-    "start": 97.933,
-    "end": 98.054
-  },
-  {
-    "word": "not",
-    "start": 98.094,
-    "end": 98.234
-  },
-  {
-    "word": "shatter",
-    "start": 98.294,
-    "end": 98.634
-  },
-  {
-    "word": "against",
-    "start": 98.694,
-    "end": 98.934
-  },
-  {
-    "word": "the",
-    "start": 98.974,
-    "end": 99.054
-  },
-  {
-    "word": "concrete",
-    "start": 99.094,
-    "end": 99.555
-  },
-  {
-    "word": "floor.",
-    "start": 99.595,
-    "end": 99.895
-  },
-  {
-    "word": "Instead,",
-    "start": 100.576,
-    "end": 100.996
-  },
-  {
-    "word": "it",
-    "start": 101.457,
-    "end": 101.517
-  },
-  {
-    "word": "bounced",
-    "start": 101.577,
-    "end": 101.917
-  },
-  {
-    "word": "with",
-    "start": 101.977,
-    "end": 102.097
-  },
-  {
-    "word": "a",
-    "start": 102.137,
-    "end": 102.157
-  },
-  {
-    "word": "dull",
-    "start": 102.217,
-    "end": 102.497
-  },
-  {
-    "word": "heavy",
-    "start": 102.638,
-    "end": 102.858
-  },
-  {
-    "word": "thud,",
-    "start": 102.898,
-    "end": 103.158
-  },
-  {
-    "word": "the",
-    "start": 103.578,
-    "end": 103.679
-  },
-  {
-    "word": "sound",
-    "start": 103.719,
-    "end": 104.019
-  },
-  {
-    "word": "echoed,",
-    "start": 104.119,
-    "end": 104.459
-  },
-  {
-    "word": "not",
-    "start": 105.0,
-    "end": 105.16
-  },
-  {
-    "word": "once,",
-    "start": 105.3,
-    "end": 105.48
-  },
-  {
-    "word": "but",
-    "start": 106.041,
-    "end": 106.161
-  },
-  {
-    "word": "a",
-    "start": 106.201,
-    "end": 106.221
-  },
-  {
-    "word": "dozen",
-    "start": 106.281,
-    "end": 106.541
-  },
-  {
-    "word": "times,",
-    "start": 106.601,
-    "end": 106.941
-  },
-  {
-    "word": "as",
-    "start": 107.562,
-    "end": 107.642
-  },
-  {
-    "word": "if",
-    "start": 107.702,
-    "end": 107.782
-  },
-  {
-    "word": "the",
-    "start": 107.822,
-    "end": 107.922
-  },
-  {
-    "word": "room",
-    "start": 107.962,
-    "end": 108.122
-  },
-  {
-    "word": "itself",
-    "start": 108.162,
-    "end": 108.523
-  },
-  {
-    "word": "were",
-    "start": 108.583,
-    "end": 108.723
-  },
-  {
-    "word": "multiplying",
-    "start": 108.763,
-    "end": 109.323
-  },
-  {
-    "word": "the",
-    "start": 109.343,
-    "end": 109.424
-  },
-  {
-    "word": "noise.",
-    "start": 109.464,
-    "end": 109.744
-  },
-  {
-    "word": "Elias",
-    "start": 110.324,
-    "end": 110.745
-  },
-  {
-    "word": "felt",
-    "start": 110.785,
-    "end": 110.965
-  },
-  {
-    "word": "a",
-    "start": 111.025,
-    "end": 111.065
-  },
-  {
-    "word": "sudden",
-    "start": 111.125,
-    "end": 111.445
-  },
-  {
-    "word": "irrational",
-    "start": 111.545,
-    "end": 112.046
-  },
-  {
-    "word": "urge",
-    "start": 112.166,
-    "end": 112.366
-  },
-  {
-    "word": "to",
-    "start": 112.406,
-    "end": 112.506
-  },
-  {
-    "word": "run.",
-    "start": 112.566,
-    "end": 112.726
-  },
-  {
-    "word": "Yet",
-    "start": 113.427,
-    "end": 113.547
-  },
-  {
-    "word": "his",
-    "start": 113.567,
-    "end": 113.667
-  },
-  {
-    "word": "feet",
-    "start": 113.747,
-    "end": 113.967
-  },
-  {
-    "word": "remained",
-    "start": 114.047,
-    "end": 114.388
-  },
-  {
-    "word": "rooted",
-    "start": 114.468,
-    "end": 114.728
-  },
-  {
-    "word": "to",
-    "start": 114.788,
-    "end": 114.868
-  },
-  {
-    "word": "the",
-    "start": 114.908,
-    "end": 114.988
-  },
-  {
-    "word": "cold",
-    "start": 115.028,
-    "end": 115.348
-  },
-  {
-    "word": "damp",
-    "start": 115.428,
-    "end": 115.689
-  },
-  {
-    "word": "floor.",
-    "start": 115.729,
-    "end": 116.049
-  },
-  {
-    "word": "He",
-    "start": 116.949,
-    "end": 117.05
-  },
-  {
-    "word": "reached",
-    "start": 117.13,
-    "end": 117.39
-  },
-  {
-    "word": "for",
-    "start": 117.45,
-    "end": 117.55
-  },
-  {
-    "word": "the",
-    "start": 117.57,
-    "end": 117.63
-  },
-  {
-    "word": "next",
-    "start": 117.67,
-    "end": 117.87
-  },
-  {
-    "word": "vile.",
-    "start": 117.95,
-    "end": 118.29
-  },
-  {
-    "word": "His",
-    "start": 119.011,
-    "end": 119.131
-  },
-  {
-    "word": "hands",
-    "start": 119.191,
-    "end": 119.491
-  },
-  {
-    "word": "trembling",
-    "start": 119.631,
-    "end": 120.032
-  },
-  {
-    "word": "with",
-    "start": 120.092,
-    "end": 120.192
-  },
-  {
-    "word": "a",
-    "start": 120.232,
-    "end": 120.272
-  },
-  {
-    "word": "curiosity",
-    "start": 120.312,
-    "end": 120.972
-  },
-  {
-    "word": "that",
-    "start": 121.032,
-    "end": 121.172
-  },
-  {
-    "word": "overrode",
-    "start": 121.292,
-    "end": 121.733
-  },
-  {
-    "word": "his",
-    "start": 121.793,
-    "end": 121.893
-  },
-  {
-    "word": "growing",
-    "start": 121.953,
-    "end": 122.253
-  },
-  {
-    "word": "sense",
-    "start": 122.313,
-    "end": 122.553
-  },
-  {
-    "word": "of",
-    "start": 122.593,
-    "end": 122.653
-  },
-  {
-    "word": "dread,",
-    "start": 122.693,
-    "end": 122.974
-  },
-  {
-    "word": "the",
-    "start": 123.394,
-    "end": 123.494
-  },
-  {
-    "word": "label",
-    "start": 123.534,
-    "end": 123.834
-  },
-  {
-    "word": "on",
-    "start": 123.934,
-    "end": 123.994
-  },
-  {
-    "word": "this",
-    "start": 124.014,
-    "end": 124.154
-  },
-  {
-    "word": "one-bore",
-    "start": 124.274,
-    "end": 124.675
-  },
-  {
-    "word": "his",
-    "start": 124.735,
-    "end": 124.855
-  },
-  {
-    "word": "own",
-    "start": 124.935,
-    "end": 125.055
-  },
-  {
-    "word": "name,",
-    "start": 125.115,
-    "end": 125.355
-  },
-  {
-    "word": "written",
-    "start": 125.815,
-    "end": 126.076
-  },
-  {
-    "word": "in",
-    "start": 126.116,
-    "end": 126.176
-  },
-  {
-    "word": "the",
-    "start": 126.216,
-    "end": 126.296
-  },
-  {
-    "word": "same",
-    "start": 126.336,
-    "end": 126.536
-  },
-  {
-    "word": "shifting",
-    "start": 126.596,
-    "end": 126.976
-  },
-  {
-    "word": "impossible",
-    "start": 127.096,
-    "end": 127.597
-  },
-  {
-    "word": "ink",
-    "start": 127.697,
-    "end": 127.817
-  },
-  {
-    "word": "as",
-    "start": 127.897,
-    "end": 127.997
-  },
-  {
-    "word": "the",
-    "start": 128.037,
-    "end": 128.117
-  },
-  {
-    "word": "others.",
-    "start": 128.177,
-    "end": 128.437
-  },
-  {
-    "word": "He",
-    "start": 128.938,
-    "end": 129.058
-  },
-  {
-    "word": "froze,",
-    "start": 129.098,
-    "end": 129.478
-  },
-  {
-    "word": "his",
-    "start": 129.978,
-    "end": 130.098
-  },
-  {
-    "word": "heart",
-    "start": 130.158,
-    "end": 130.379
-  },
-  {
-    "word": "hammering",
-    "start": 130.439,
-    "end": 130.819
-  },
-  {
-    "word": "against",
-    "start": 130.879,
-    "end": 131.119
-  },
-  {
-    "word": "his",
-    "start": 131.159,
-    "end": 131.279
-  },
-  {
-    "word": "ribs",
-    "start": 131.339,
-    "end": 131.599
-  },
-  {
-    "word": "like",
-    "start": 131.699,
-    "end": 131.84
-  },
-  {
-    "word": "a",
-    "start": 131.88,
-    "end": 131.9
-  },
-  {
-    "word": "trapped",
-    "start": 131.98,
-    "end": 132.28
-  },
-  {
-    "word": "bird",
-    "start": 132.38,
-    "end": 132.62
-  },
-  {
-    "word": "desperate",
-    "start": 132.68,
-    "end": 133.08
-  },
-  {
-    "word": "for",
-    "start": 133.12,
-    "end": 133.22
-  },
-  {
-    "word": "the",
-    "start": 133.26,
-    "end": 133.321
-  },
-  {
-    "word": "sky.",
-    "start": 133.361,
-    "end": 133.701
-  },
-  {
-    "word": "The",
-    "start": 134.141,
-    "end": 134.241
-  },
-  {
-    "word": "date",
-    "start": 134.261,
-    "end": 134.481
-  },
-  {
-    "word": "on",
-    "start": 134.541,
-    "end": 134.621
-  },
-  {
-    "word": "the",
-    "start": 134.641,
-    "end": 134.721
-  },
-  {
-    "word": "vile",
-    "start": 134.762,
-    "end": 135.082
-  },
-  {
-    "word": "was",
-    "start": 135.142,
-    "end": 135.262
-  },
-  {
-    "word": "for",
-    "start": 135.302,
-    "end": 135.422
-  },
-  {
-    "word": "tomorrow.",
-    "start": 135.462,
-    "end": 135.882
-  },
-  {
-    "word": "A",
-    "start": 136.483,
-    "end": 136.543
-  },
-  {
-    "word": "day",
-    "start": 136.583,
-    "end": 136.783
-  },
-  {
-    "word": "that",
-    "start": 136.843,
-    "end": 136.963
-  },
-  {
-    "word": "had",
-    "start": 137.003,
-    "end": 137.103
-  },
-  {
-    "word": "not",
-    "start": 137.163,
-    "end": 137.323
-  },
-  {
-    "word": "yet",
-    "start": 137.363,
-    "end": 137.523
-  },
-  {
-    "word": "dawned,",
-    "start": 137.583,
-    "end": 137.944
-  },
-  {
-    "word": "let",
-    "start": 138.424,
-    "end": 138.564
-  },
-  {
-    "word": "alone",
-    "start": 138.624,
-    "end": 138.884
-  },
-  {
-    "word": "past.",
-    "start": 138.964,
-    "end": 139.285
-  },
-  {
-    "word": "He",
-    "start": 140.065,
-    "end": 140.145
-  },
-  {
-    "word": "looked",
-    "start": 140.185,
-    "end": 140.386
-  },
-  {
-    "word": "around",
-    "start": 140.426,
-    "end": 140.646
-  },
-  {
-    "word": "his",
-    "start": 140.686,
-    "end": 140.786
-  },
-  {
-    "word": "office,",
-    "start": 140.886,
-    "end": 141.166
-  },
-  {
-    "word": "seeing",
-    "start": 141.687,
-    "end": 141.947
-  },
-  {
-    "word": "the",
-    "start": 141.967,
-    "end": 142.047
-  },
-  {
-    "word": "rows",
-    "start": 142.087,
-    "end": 142.308
-  },
-  {
-    "word": "of",
-    "start": 142.348,
-    "end": 142.408
-  },
-  {
-    "word": "cabinets",
-    "start": 142.468,
-    "end": 142.868
-  },
-  {
-    "word": "as",
-    "start": 143.029,
-    "end": 143.109
-  },
-  {
-    "word": "if",
-    "start": 143.189,
-    "end": 143.269
-  },
-  {
-    "word": "for",
-    "start": 143.329,
-    "end": 143.429
-  },
-  {
-    "word": "the",
-    "start": 143.449,
-    "end": 143.509
-  },
-  {
-    "word": "first",
-    "start": 143.549,
-    "end": 143.749
-  },
-  {
-    "word": "time,",
-    "start": 143.809,
-    "end": 144.09
-  },
-  {
-    "word": "realizing",
-    "start": 144.67,
-    "end": 145.131
-  },
-  {
-    "word": "they",
-    "start": 145.171,
-    "end": 145.291
-  },
-  {
-    "word": "weren't",
-    "start": 145.311,
-    "end": 145.511
-  },
-  {
-    "word": "just",
-    "start": 145.551,
-    "end": 145.712
-  },
-  {
-    "word": "storage",
-    "start": 145.752,
-    "end": 146.152
-  },
-  {
-    "word": "but",
-    "start": 146.272,
-    "end": 146.392
-  },
-  {
-    "word": "cages.",
-    "start": 146.452,
-    "end": 146.833
-  },
-  {
-    "word": "The",
-    "start": 147.353,
-    "end": 147.434
-  },
-  {
-    "word": "shadows",
-    "start": 147.474,
-    "end": 147.894
-  },
-  {
-    "word": "in",
-    "start": 147.934,
-    "end": 148.014
-  },
-  {
-    "word": "the",
-    "start": 148.034,
-    "end": 148.094
-  },
-  {
-    "word": "corners",
-    "start": 148.134,
-    "end": 148.455
-  },
-  {
-    "word": "of",
-    "start": 148.495,
-    "end": 148.555
-  },
-  {
-    "word": "the",
-    "start": 148.575,
-    "end": 148.675
-  },
-  {
-    "word": "room",
-    "start": 148.715,
-    "end": 148.935
-  },
-  {
-    "word": "seemed",
-    "start": 148.995,
-    "end": 149.236
-  },
-  {
-    "word": "to",
-    "start": 149.276,
-    "end": 149.336
-  },
-  {
-    "word": "stretch",
-    "start": 149.396,
-    "end": 149.716
-  },
-  {
-    "word": "and",
-    "start": 149.856,
-    "end": 149.956
-  },
-  {
-    "word": "coalesce",
-    "start": 150.016,
-    "end": 150.457
-  },
-  {
-    "word": "into",
-    "start": 150.537,
-    "end": 150.717
-  },
-  {
-    "word": "tall,",
-    "start": 150.757,
-    "end": 151.038
-  },
-  {
-    "word": "thin",
-    "start": 151.658,
-    "end": 151.859
-  },
-  {
-    "word": "shapes",
-    "start": 151.939,
-    "end": 152.239
-  },
-  {
-    "word": "that",
-    "start": 152.339,
-    "end": 152.479
-  },
-  {
-    "word": "lacked",
-    "start": 152.519,
-    "end": 152.78
-  },
-  {
-    "word": "any",
-    "start": 152.9,
-    "end": 153.04
-  },
-  {
-    "word": "human",
-    "start": 153.1,
-    "end": 153.36
-  },
-  {
-    "word": "warmth.",
-    "start": 153.4,
-    "end": 153.661
-  },
-  {
-    "word": "He",
-    "start": 154.241,
-    "end": 154.341
-  },
-  {
-    "word": "realized",
-    "start": 154.381,
-    "end": 154.802
-  },
-  {
-    "word": "then",
-    "start": 154.842,
-    "end": 155.022
-  },
-  {
-    "word": "that",
-    "start": 155.102,
-    "end": 155.222
-  },
-  {
-    "word": "the",
-    "start": 155.262,
-    "end": 155.343
-  },
-  {
-    "word": "agency",
-    "start": 155.443,
-    "end": 155.843
-  },
-  {
-    "word": "hadn't",
-    "start": 155.883,
-    "end": 156.103
-  },
-  {
-    "word": "been",
-    "start": 156.123,
-    "end": 156.284
-  },
-  {
-    "word": "collecting",
-    "start": 156.324,
-    "end": 156.744
-  },
-  {
-    "word": "the",
-    "start": 156.764,
-    "end": 156.824
-  },
-  {
-    "word": "belongings",
-    "start": 156.864,
-    "end": 157.325
-  },
-  {
-    "word": "of",
-    "start": 157.365,
-    "end": 157.425
-  },
-  {
-    "word": "the",
-    "start": 157.465,
-    "end": 157.525
-  },
-  {
-    "word": "dead.",
-    "start": 157.565,
-    "end": 157.785
-  },
-  {
-    "word": "They",
-    "start": 158.466,
-    "end": 158.566
-  },
-  {
-    "word": "had",
-    "start": 158.606,
-    "end": 158.666
-  },
-  {
-    "word": "been",
-    "start": 158.706,
-    "end": 158.826
-  },
-  {
-    "word": "collecting",
-    "start": 158.866,
-    "end": 159.267
-  },
-  {
-    "word": "the",
-    "start": 159.307,
-    "end": 159.387
-  },
-  {
-    "word": "moments",
-    "start": 159.427,
-    "end": 159.707
-  },
-  {
-    "word": "they",
-    "start": 159.747,
-    "end": 159.867
-  },
-  {
-    "word": "had",
-    "start": 159.907,
-    "end": 159.987
-  },
-  {
-    "word": "stolen.",
-    "start": 160.048,
-    "end": 160.408
-  },
-  {
-    "word": "Every",
-    "start": 160.908,
-    "end": 161.109
-  },
-  {
-    "word": "vile",
-    "start": 161.149,
-    "end": 161.469
-  },
-  {
-    "word": "represented",
-    "start": 161.529,
-    "end": 161.989
-  },
-  {
-    "word": "a",
-    "start": 162.009,
-    "end": 162.049
-  },
-  {
-    "word": "life",
-    "start": 162.109,
-    "end": 162.33
-  },
-  {
-    "word": "cut",
-    "start": 162.41,
-    "end": 162.57
-  },
-  {
-    "word": "short.",
-    "start": 162.65,
-    "end": 162.91
-  },
-  {
-    "word": "A",
-    "start": 163.511,
-    "end": 163.551
-  },
-  {
-    "word": "breath",
-    "start": 163.611,
-    "end": 163.851
-  },
-  {
-    "word": "taken",
-    "start": 163.931,
-    "end": 164.211
-  },
-  {
-    "word": "before",
-    "start": 164.251,
-    "end": 164.512
-  },
-  {
-    "word": "it",
-    "start": 164.532,
-    "end": 164.592
-  },
-  {
-    "word": "was",
-    "start": 164.612,
-    "end": 164.712
-  },
-  {
-    "word": "due.",
-    "start": 164.772,
-    "end": 164.992
-  },
-  {
-    "word": "A",
-    "start": 165.593,
-    "end": 165.653
-  },
-  {
-    "word": "secret",
-    "start": 165.713,
-    "end": 166.033
-  },
-  {
-    "word": "harvested",
-    "start": 166.093,
-    "end": 166.494
-  },
-  {
-    "word": "by",
-    "start": 166.554,
-    "end": 166.654
-  },
-  {
-    "word": "those",
-    "start": 166.694,
-    "end": 166.894
-  },
-  {
-    "word": "who",
-    "start": 166.934,
-    "end": 167.074
-  },
-  {
-    "word": "watched",
-    "start": 167.114,
-    "end": 167.414
-  },
-  {
-    "word": "from",
-    "start": 167.454,
-    "end": 167.595
-  },
-  {
-    "word": "the",
-    "start": 167.615,
-    "end": 167.675
-  },
-  {
-    "word": "dark.",
-    "start": 167.715,
-    "end": 167.975
-  },
-  {
-    "word": "Elias",
-    "start": 168.435,
-    "end": 168.816
-  },
-  {
-    "word": "scrambled",
-    "start": 168.856,
-    "end": 169.256
-  },
-  {
-    "word": "backward,",
-    "start": 169.316,
-    "end": 169.697
-  },
-  {
-    "word": "knocking",
-    "start": 170.277,
-    "end": 170.577
-  },
-  {
-    "word": "over",
-    "start": 170.637,
-    "end": 170.798
-  },
-  {
-    "word": "a",
-    "start": 170.838,
-    "end": 170.858
-  },
-  {
-    "word": "stack",
-    "start": 170.918,
-    "end": 171.158
-  },
-  {
-    "word": "of",
-    "start": 171.198,
-    "end": 171.258
-  },
-  {
-    "word": "files",
-    "start": 171.318,
-    "end": 171.678
-  },
-  {
-    "word": "that",
-    "start": 171.718,
-    "end": 171.839
-  },
-  {
-    "word": "spilled",
-    "start": 171.919,
-    "end": 172.219
-  },
-  {
-    "word": "across",
-    "start": 172.259,
-    "end": 172.539
-  },
-  {
-    "word": "the",
-    "start": 172.579,
-    "end": 172.639
-  },
-  {
-    "word": "floor",
-    "start": 172.679,
-    "end": 173.0
-  },
-  {
-    "word": "like",
-    "start": 173.06,
-    "end": 173.2
-  },
-  {
-    "word": "a",
-    "start": 173.24,
-    "end": 173.28
-  },
-  {
-    "word": "deck",
-    "start": 173.34,
-    "end": 173.56
-  },
-  {
-    "word": "of",
-    "start": 173.6,
-    "end": 173.68
-  },
-  {
-    "word": "cursed",
-    "start": 173.74,
-    "end": 174.041
-  },
-  {
-    "word": "cards.",
-    "start": 174.081,
-    "end": 174.401
-  },
-  {
-    "word": "The",
-    "start": 174.901,
-    "end": 174.982
-  },
-  {
-    "word": "whisper",
-    "start": 175.022,
-    "end": 175.382
-  },
-  {
-    "word": "grew",
-    "start": 175.422,
-    "end": 175.602
-  },
-  {
-    "word": "louder.",
-    "start": 175.662,
-    "end": 176.002
-  },
-  {
-    "word": "Turning",
-    "start": 176.623,
-    "end": 176.943
-  },
-  {
-    "word": "into",
-    "start": 177.003,
-    "end": 177.203
-  },
-  {
-    "word": "a",
-    "start": 177.243,
-    "end": 177.283
-  },
-  {
-    "word": "chorus",
-    "start": 177.343,
-    "end": 177.663
-  },
-  {
-    "word": "of",
-    "start": 177.703,
-    "end": 177.763
-  },
-  {
-    "word": "voices",
-    "start": 177.823,
-    "end": 178.224
-  },
-  {
-    "word": "that",
-    "start": 178.344,
-    "end": 178.484
-  },
-  {
-    "word": "sounded",
-    "start": 178.544,
-    "end": 178.884
-  },
-  {
-    "word": "hauntingly",
-    "start": 178.944,
-    "end": 179.424
-  },
-  {
-    "word": "like",
-    "start": 179.504,
-    "end": 179.644
-  },
-  {
-    "word": "his",
-    "start": 179.684,
-    "end": 179.784
-  },
-  {
-    "word": "own,",
-    "start": 179.904,
-    "end": 180.044
-  },
-  {
-    "word": "he",
-    "start": 180.504,
-    "end": 180.604
-  },
-  {
-    "word": "grabbed",
-    "start": 180.645,
-    "end": 180.965
-  },
-  {
-    "word": "a",
-    "start": 181.025,
-    "end": 181.065
-  },
-  {
-    "word": "heavy",
-    "start": 181.145,
-    "end": 181.365
-  },
-  {
-    "word": "metal",
-    "start": 181.405,
-    "end": 181.625
-  },
-  {
-    "word": "paperweight,",
-    "start": 181.645,
-    "end": 182.145
-  },
-  {
-    "word": "intending",
-    "start": 182.705,
-    "end": 183.085
-  },
-  {
-    "word": "to",
-    "start": 183.125,
-    "end": 183.205
-  },
-  {
-    "word": "smash",
-    "start": 183.265,
-    "end": 183.586
-  },
-  {
-    "word": "the",
-    "start": 183.626,
-    "end": 183.706
-  },
-  {
-    "word": "vile",
-    "start": 183.746,
-    "end": 184.046
-  },
-  {
-    "word": "with",
-    "start": 184.086,
-    "end": 184.186
-  },
-  {
-    "word": "his",
-    "start": 184.226,
-    "end": 184.326
-  },
-  {
-    "word": "name",
-    "start": 184.386,
-    "end": 184.566
-  },
-  {
-    "word": "on",
-    "start": 184.646,
-    "end": 184.706
-  },
-  {
-    "word": "it,",
-    "start": 184.746,
-    "end": 184.806
-  },
-  {
-    "word": "hoping",
-    "start": 185.406,
-    "end": 185.666
-  },
-  {
-    "word": "to",
-    "start": 185.706,
-    "end": 185.786
-  },
-  {
-    "word": "break",
-    "start": 185.826,
-    "end": 186.006
-  },
-  {
-    "word": "the",
-    "start": 186.046,
-    "end": 186.127
-  },
-  {
-    "word": "cycle.",
-    "start": 186.187,
-    "end": 186.507
-  },
-  {
-    "word": "But",
-    "start": 186.947,
-    "end": 187.047
-  },
-  {
-    "word": "as",
-    "start": 187.107,
-    "end": 187.207
-  },
-  {
-    "word": "the",
-    "start": 187.247,
-    "end": 187.347
-  },
-  {
-    "word": "metal",
-    "start": 187.387,
-    "end": 187.627
-  },
-  {
-    "word": "descended,",
-    "start": 187.667,
-    "end": 188.147
-  },
-  {
-    "word": "his",
-    "start": 188.687,
-    "end": 188.808
-  },
-  {
-    "word": "arms",
-    "start": 188.968,
-    "end": 189.148
-  },
-  {
-    "word": "stopped",
-    "start": 189.228,
-    "end": 189.568
-  },
-  {
-    "word": "in",
-    "start": 189.608,
-    "end": 189.688
-  },
-  {
-    "word": "mid-air,",
-    "start": 189.748,
-    "end": 190.128
-  },
-  {
-    "word": "held",
-    "start": 190.708,
-    "end": 190.968
-  },
-  {
-    "word": "by",
-    "start": 191.028,
-    "end": 191.168
-  },
-  {
-    "word": "an",
-    "start": 191.188,
-    "end": 191.248
-  },
-  {
-    "word": "invisible",
-    "start": 191.308,
-    "end": 191.789
-  },
-  {
-    "word": "icy",
-    "start": 192.249,
-    "end": 192.469
-  },
-  {
-    "word": "grip.",
-    "start": 192.509,
-    "end": 192.749
-  },
-  {
-    "word": "The",
-    "start": 193.169,
-    "end": 193.269
-  },
-  {
-    "word": "room",
-    "start": 193.309,
-    "end": 193.489
-  },
-  {
-    "word": "began",
-    "start": 193.529,
-    "end": 193.789
-  },
-  {
-    "word": "to",
-    "start": 193.829,
-    "end": 193.889
-  },
-  {
-    "word": "dissolve.",
-    "start": 193.929,
-    "end": 194.35
-  },
-  {
-    "word": "The",
-    "start": 194.87,
-    "end": 194.97
-  },
-  {
-    "word": "walls",
-    "start": 195.01,
-    "end": 195.29
-  },
-  {
-    "word": "peeling",
-    "start": 195.35,
-    "end": 195.63
-  },
-  {
-    "word": "away",
-    "start": 195.67,
-    "end": 195.91
-  },
-  {
-    "word": "to",
-    "start": 195.97,
-    "end": 196.05
-  },
-  {
-    "word": "reveal",
-    "start": 196.09,
-    "end": 196.39
-  },
-  {
-    "word": "a",
-    "start": 196.43,
-    "end": 196.47
-  },
-  {
-    "word": "vast,",
-    "start": 196.53,
-    "end": 196.89
-  },
-  {
-    "word": "infinite",
-    "start": 197.471,
-    "end": 197.791
-  },
-  {
-    "word": "darkness",
-    "start": 197.831,
-    "end": 198.231
-  },
-  {
-    "word": "filled",
-    "start": 198.311,
-    "end": 198.551
-  },
-  {
-    "word": "with",
-    "start": 198.591,
-    "end": 198.711
-  },
-  {
-    "word": "millions",
-    "start": 198.811,
-    "end": 199.171
-  },
-  {
-    "word": "of",
-    "start": 199.291,
-    "end": 199.351
-  },
-  {
-    "word": "shimmering",
-    "start": 199.451,
-    "end": 199.792
-  },
-  {
-    "word": "viles.",
-    "start": 199.832,
-    "end": 200.172
-  },
-  {
-    "word": "He",
-    "start": 201.132,
-    "end": 201.212
-  },
-  {
-    "word": "saw",
-    "start": 201.272,
-    "end": 201.492
-  },
-  {
-    "word": "the",
-    "start": 201.532,
-    "end": 201.612
-  },
-  {
-    "word": "faces",
-    "start": 201.652,
-    "end": 201.992
-  },
-  {
-    "word": "of",
-    "start": 202.052,
-    "end": 202.092
-  },
-  {
-    "word": "the",
-    "start": 202.132,
-    "end": 202.212
-  },
-  {
-    "word": "people",
-    "start": 202.252,
-    "end": 202.513
-  },
-  {
-    "word": "whose",
-    "start": 202.573,
-    "end": 202.753
-  },
-  {
-    "word": "lives",
-    "start": 202.813,
-    "end": 203.093
-  },
-  {
-    "word": "he",
-    "start": 203.133,
-    "end": 203.213
-  },
-  {
-    "word": "had",
-    "start": 203.253,
-    "end": 203.333
-  },
-  {
-    "word": "catalogued.",
-    "start": 203.373,
-    "end": 203.933
-  },
-  {
-    "word": "Their",
-    "start": 204.493,
-    "end": 204.653
-  },
-  {
-    "word": "eyes",
-    "start": 204.793,
-    "end": 204.933
-  },
-  {
-    "word": "wide",
-    "start": 205.033,
-    "end": 205.374
-  },
-  {
-    "word": "and",
-    "start": 205.454,
-    "end": 205.554
-  },
-  {
-    "word": "pleading",
-    "start": 205.614,
-    "end": 205.974
-  },
-  {
-    "word": "in",
-    "start": 206.054,
-    "end": 206.114
-  },
-  {
-    "word": "the",
-    "start": 206.154,
-    "end": 206.234
-  },
-  {
-    "word": "silver",
-    "start": 206.274,
-    "end": 206.574
-  },
-  {
-    "word": "liquid.",
-    "start": 206.614,
-    "end": 206.934
-  },
-  {
-    "word": "They",
-    "start": 207.334,
-    "end": 207.454
-  },
-  {
-    "word": "were",
-    "start": 207.474,
-    "end": 207.594
-  },
-  {
-    "word": "not",
-    "start": 207.654,
-    "end": 207.794
-  },
-  {
-    "word": "just",
-    "start": 207.834,
-    "end": 208.034
-  },
-  {
-    "word": "memories.",
-    "start": 208.114,
-    "end": 208.495
-  },
-  {
-    "word": "They",
-    "start": 209.255,
-    "end": 209.375
-  },
-  {
-    "word": "were",
-    "start": 209.395,
-    "end": 209.515
-  },
-  {
-    "word": "the",
-    "start": 209.535,
-    "end": 209.615
-  },
-  {
-    "word": "fuel",
-    "start": 209.675,
-    "end": 209.995
-  },
-  {
-    "word": "for",
-    "start": 210.055,
-    "end": 210.175
-  },
-  {
-    "word": "something",
-    "start": 210.215,
-    "end": 210.535
-  },
-  {
-    "word": "that",
-    "start": 210.575,
-    "end": 210.695
-  },
-  {
-    "word": "had",
-    "start": 210.715,
-    "end": 210.815
-  },
-  {
-    "word": "been",
-    "start": 210.835,
-    "end": 210.996
-  },
-  {
-    "word": "hungry",
-    "start": 211.036,
-    "end": 211.396
-  },
-  {
-    "word": "for",
-    "start": 211.456,
-    "end": 211.556
-  },
-  {
-    "word": "centuries.",
-    "start": 211.596,
-    "end": 212.056
-  },
-  {
-    "word": "A",
-    "start": 212.596,
-    "end": 212.636
-  },
-  {
-    "word": "figure",
-    "start": 212.696,
-    "end": 212.956
-  },
-  {
-    "word": "stepped",
-    "start": 212.996,
-    "end": 213.256
-  },
-  {
-    "word": "out",
-    "start": 213.316,
-    "end": 213.416
-  },
-  {
-    "word": "from",
-    "start": 213.456,
-    "end": 213.576
-  },
-  {
-    "word": "the",
-    "start": 213.596,
-    "end": 213.676
-  },
-  {
-    "word": "shadows,",
-    "start": 213.716,
-    "end": 214.097
-  },
-  {
-    "word": "wearing",
-    "start": 214.677,
-    "end": 214.937
-  },
-  {
-    "word": "a",
-    "start": 214.977,
-    "end": 214.997
-  },
-  {
-    "word": "suit",
-    "start": 215.077,
-    "end": 215.317
-  },
-  {
-    "word": "identical",
-    "start": 215.377,
-    "end": 215.797
-  },
-  {
-    "word": "to",
-    "start": 215.857,
-    "end": 215.957
-  },
-  {
-    "word": "the",
-    "start": 215.977,
-    "end": 216.057
-  },
-  {
-    "word": "one",
-    "start": 216.197,
-    "end": 216.317
-  },
-  {
-    "word": "Elias",
-    "start": 216.417,
-    "end": 216.798
-  },
-  {
-    "word": "war",
-    "start": 216.838,
-    "end": 217.098
-  },
-  {
-    "word": "every",
-    "start": 217.218,
-    "end": 217.418
-  },
-  {
-    "word": "day.",
-    "start": 217.458,
-    "end": 217.678
-  },
-  {
-    "word": "The",
-    "start": 218.118,
-    "end": 218.218
-  },
-  {
-    "word": "figure",
-    "start": 218.258,
-    "end": 218.538
-  },
-  {
-    "word": "had",
-    "start": 218.578,
-    "end": 218.718
-  },
-  {
-    "word": "no",
-    "start": 218.778,
-    "end": 218.918
-  },
-  {
-    "word": "face,",
-    "start": 218.978,
-    "end": 219.258
-  },
-  {
-    "word": "only",
-    "start": 219.859,
-    "end": 220.059
-  },
-  {
-    "word": "a",
-    "start": 220.119,
-    "end": 220.159
-  },
-  {
-    "word": "smooth,",
-    "start": 220.239,
-    "end": 220.659
-  },
-  {
-    "word": "featureless",
-    "start": 220.799,
-    "end": 221.239
-  },
-  {
-    "word": "surface",
-    "start": 221.279,
-    "end": 221.639
-  },
-  {
-    "word": "where",
-    "start": 221.699,
-    "end": 221.859
-  },
-  {
-    "word": "eyes",
-    "start": 222.059,
-    "end": 222.219
-  },
-  {
-    "word": "and",
-    "start": 222.34,
-    "end": 222.42
-  },
-  {
-    "word": "a",
-    "start": 222.46,
-    "end": 222.5
-  },
-  {
-    "word": "mouth",
-    "start": 222.54,
-    "end": 222.8
-  },
-  {
-    "word": "should",
-    "start": 222.88,
-    "end": 223.04
-  },
-  {
-    "word": "have",
-    "start": 223.06,
-    "end": 223.16
-  },
-  {
-    "word": "been.",
-    "start": 223.18,
-    "end": 223.36
-  },
-  {
-    "word": "It",
-    "start": 223.88,
-    "end": 223.94
-  },
-  {
-    "word": "reached",
-    "start": 224.0,
-    "end": 224.26
-  },
-  {
-    "word": "out,",
-    "start": 224.361,
-    "end": 224.481
-  },
-  {
-    "word": "its",
-    "start": 224.981,
-    "end": 225.081
-  },
-  {
-    "word": "fingers",
-    "start": 225.141,
-    "end": 225.462
-  },
-  {
-    "word": "long",
-    "start": 225.522,
-    "end": 225.822
-  },
-  {
-    "word": "and",
-    "start": 225.882,
-    "end": 225.982
-  },
-  {
-    "word": "spindly,",
-    "start": 226.042,
-    "end": 226.483
-  },
-  {
-    "word": "and",
-    "start": 226.963,
-    "end": 227.063
-  },
-  {
-    "word": "took",
-    "start": 227.083,
-    "end": 227.263
-  },
-  {
-    "word": "the",
-    "start": 227.303,
-    "end": 227.384
-  },
-  {
-    "word": "vial",
-    "start": 227.424,
-    "end": 227.744
-  },
-  {
-    "word": "from",
-    "start": 227.784,
-    "end": 227.904
-  },
-  {
-    "word": "Elias'",
-    "start": 227.964,
-    "end": 228.505
-  },
-  {
-    "word": "paralyzed",
-    "start": 228.585,
-    "end": 229.105
-  },
-  {
-    "word": "hand.",
-    "start": 229.145,
-    "end": 229.426
-  },
-  {
-    "word": "The",
-    "start": 229.866,
-    "end": 229.966
-  },
-  {
-    "word": "figure",
-    "start": 230.006,
-    "end": 230.266
-  },
-  {
-    "word": "turned",
-    "start": 230.306,
-    "end": 230.587
-  },
-  {
-    "word": "the",
-    "start": 230.647,
-    "end": 230.707
-  },
-  {
-    "word": "vial",
-    "start": 230.747,
-    "end": 231.047
-  },
-  {
-    "word": "over,",
-    "start": 231.167,
-    "end": 231.387
-  },
-  {
-    "word": "and",
-    "start": 231.908,
-    "end": 231.988
-  },
-  {
-    "word": "the",
-    "start": 232.028,
-    "end": 232.108
-  },
-  {
-    "word": "silver",
-    "start": 232.148,
-    "end": 232.469
-  },
-  {
-    "word": "liquid",
-    "start": 232.509,
-    "end": 232.829
-  },
-  {
-    "word": "began",
-    "start": 232.889,
-    "end": 233.149
-  },
-  {
-    "word": "to",
-    "start": 233.189,
-    "end": 233.269
-  },
-  {
-    "word": "drain",
-    "start": 233.329,
-    "end": 233.63
-  },
-  {
-    "word": "into",
-    "start": 233.71,
-    "end": 233.85
-  },
-  {
-    "word": "the",
-    "start": 233.89,
-    "end": 233.97
-  },
-  {
-    "word": "palm",
-    "start": 233.99,
-    "end": 234.27
-  },
-  {
-    "word": "of",
-    "start": 234.29,
-    "end": 234.35
-  },
-  {
-    "word": "its",
-    "start": 234.41,
-    "end": 234.49
-  },
-  {
-    "word": "hand,",
-    "start": 234.531,
-    "end": 234.811
-  },
-  {
-    "word": "glowing",
-    "start": 235.411,
-    "end": 235.792
-  },
-  {
-    "word": "with",
-    "start": 235.832,
-    "end": 235.952
-  },
-  {
-    "word": "a",
-    "start": 235.992,
-    "end": 236.032
-  },
-  {
-    "word": "sickly",
-    "start": 236.092,
-    "end": 236.372
-  },
-  {
-    "word": "light.",
-    "start": 236.432,
-    "end": 236.653
-  },
-  {
-    "word": "Elias",
-    "start": 237.233,
-    "end": 237.654
-  },
-  {
-    "word": "felt",
-    "start": 237.714,
-    "end": 237.894
-  },
-  {
-    "word": "his",
-    "start": 237.934,
-    "end": 238.034
-  },
-  {
-    "word": "own",
-    "start": 238.114,
-    "end": 238.234
-  },
-  {
-    "word": "memories",
-    "start": 238.294,
-    "end": 238.635
-  },
-  {
-    "word": "slipping",
-    "start": 238.715,
-    "end": 239.015
-  },
-  {
-    "word": "away,",
-    "start": 239.075,
-    "end": 239.355
-  },
-  {
-    "word": "the",
-    "start": 239.936,
-    "end": 240.016
-  },
-  {
-    "word": "names",
-    "start": 240.076,
-    "end": 240.336
-  },
-  {
-    "word": "of",
-    "start": 240.376,
-    "end": 240.436
-  },
-  {
-    "word": "his",
-    "start": 240.476,
-    "end": 240.556
-  },
-  {
-    "word": "parents,",
-    "start": 240.616,
-    "end": 240.957
-  },
-  {
-    "word": "the",
-    "start": 241.477,
-    "end": 241.557
-  },
-  {
-    "word": "taste",
-    "start": 241.597,
-    "end": 241.898
-  },
-  {
-    "word": "of",
-    "start": 241.938,
-    "end": 241.998
-  },
-  {
-    "word": "his",
-    "start": 242.038,
-    "end": 242.118
-  },
-  {
-    "word": "morning",
-    "start": 242.178,
-    "end": 242.438
-  },
-  {
-    "word": "coffee,",
-    "start": 242.478,
-    "end": 242.859
-  },
-  {
-    "word": "the",
-    "start": 243.359,
-    "end": 243.459
-  },
-  {
-    "word": "reason",
-    "start": 243.499,
-    "end": 243.78
-  },
-  {
-    "word": "he",
-    "start": 243.82,
-    "end": 243.9
-  },
-  {
-    "word": "had",
-    "start": 243.94,
-    "end": 244.02
-  },
-  {
-    "word": "chosen",
-    "start": 244.08,
-    "end": 244.44
-  },
-  {
-    "word": "this",
-    "start": 244.48,
-    "end": 244.62
-  },
-  {
-    "word": "lonely",
-    "start": 244.72,
-    "end": 245.021
-  },
-  {
-    "word": "profession.",
-    "start": 245.081,
-    "end": 245.521
-  },
-  {
-    "word": "He",
-    "start": 245.962,
-    "end": 246.042
-  },
-  {
-    "word": "tried",
-    "start": 246.102,
-    "end": 246.282
-  },
-  {
-    "word": "to",
-    "start": 246.322,
-    "end": 246.382
-  },
-  {
-    "word": "scream,",
-    "start": 246.442,
-    "end": 246.762
-  },
-  {
-    "word": "but",
-    "start": 247.323,
-    "end": 247.423
-  },
-  {
-    "word": "his",
-    "start": 247.443,
-    "end": 247.563
-  },
-  {
-    "word": "voice",
-    "start": 247.603,
-    "end": 247.844
-  },
-  {
-    "word": "had",
-    "start": 247.884,
-    "end": 248.004
-  },
-  {
-    "word": "already",
-    "start": 248.084,
-    "end": 248.344
-  },
-  {
-    "word": "been",
-    "start": 248.364,
-    "end": 248.504
-  },
-  {
-    "word": "bottled",
-    "start": 248.564,
-    "end": 248.905
-  },
-  {
-    "word": "and",
-    "start": 249.025,
-    "end": 249.105
-  },
-  {
-    "word": "placed",
-    "start": 249.165,
-    "end": 249.425
-  },
-  {
-    "word": "on",
-    "start": 249.485,
-    "end": 249.545
-  },
-  {
-    "word": "a",
-    "start": 249.585,
-    "end": 249.606
-  },
-  {
-    "word": "shelf",
-    "start": 249.666,
-    "end": 249.946
-  },
-  {
-    "word": "in",
-    "start": 250.106,
-    "end": 250.166
-  },
-  {
-    "word": "the",
-    "start": 250.186,
-    "end": 250.246
-  },
-  {
-    "word": "back",
-    "start": 250.286,
-    "end": 250.486
-  },
-  {
-    "word": "of",
-    "start": 250.506,
-    "end": 250.567
-  },
-  {
-    "word": "the",
-    "start": 250.607,
-    "end": 250.687
-  },
-  {
-    "word": "room.",
-    "start": 250.727,
-    "end": 250.927
-  },
-  {
-    "word": "The",
-    "start": 251.367,
-    "end": 251.468
-  },
-  {
-    "word": "figure",
-    "start": 251.488,
-    "end": 251.748
-  },
-  {
-    "word": "placed",
-    "start": 251.828,
-    "end": 252.108
-  },
-  {
-    "word": "the",
-    "start": 252.168,
-    "end": 252.248
-  },
-  {
-    "word": "empty",
-    "start": 252.328,
-    "end": 252.529
-  },
-  {
-    "word": "glass",
-    "start": 252.569,
-    "end": 252.889
-  },
-  {
-    "word": "vile",
-    "start": 252.949,
-    "end": 253.249
-  },
-  {
-    "word": "back",
-    "start": 253.29,
-    "end": 253.53
-  },
-  {
-    "word": "into",
-    "start": 253.61,
-    "end": 253.77
-  },
-  {
-    "word": "the",
-    "start": 253.79,
-    "end": 253.87
-  },
-  {
-    "word": "wooden",
-    "start": 253.89,
-    "end": 254.13
-  },
-  {
-    "word": "box",
-    "start": 254.17,
-    "end": 254.451
-  },
-  {
-    "word": "and",
-    "start": 254.611,
-    "end": 254.711
-  },
-  {
-    "word": "pushed",
-    "start": 254.771,
-    "end": 255.011
-  },
-  {
-    "word": "it",
-    "start": 255.051,
-    "end": 255.111
-  },
-  {
-    "word": "toward",
-    "start": 255.172,
-    "end": 255.432
-  },
-  {
-    "word": "him.",
-    "start": 255.452,
-    "end": 255.572
-  },
-  {
-    "word": "Elias",
-    "start": 256.073,
-    "end": 256.493
-  },
-  {
-    "word": "felt",
-    "start": 256.533,
-    "end": 256.733
-  },
-  {
-    "word": "his",
-    "start": 256.773,
-    "end": 256.893
-  },
-  {
-    "word": "body",
-    "start": 256.933,
-    "end": 257.194
-  },
-  {
-    "word": "shrinking.",
-    "start": 257.234,
-    "end": 257.614
-  },
-  {
-    "word": "His",
-    "start": 258.195,
-    "end": 258.315
-  },
-  {
-    "word": "consciousness",
-    "start": 258.395,
-    "end": 258.916
-  },
-  {
-    "word": "compressing",
-    "start": 258.956,
-    "end": 259.496
-  },
-  {
-    "word": "until",
-    "start": 259.616,
-    "end": 259.837
-  },
-  {
-    "word": "it",
-    "start": 259.857,
-    "end": 259.917
-  },
-  {
-    "word": "was",
-    "start": 259.937,
-    "end": 260.037
-  },
-  {
-    "word": "nothing",
-    "start": 260.137,
-    "end": 260.417
-  },
-  {
-    "word": "more",
-    "start": 260.477,
-    "end": 260.698
-  },
-  {
-    "word": "than",
-    "start": 260.738,
-    "end": 260.858
-  },
-  {
-    "word": "a",
-    "start": 260.878,
-    "end": 260.918
-  },
-  {
-    "word": "flicker",
-    "start": 260.998,
-    "end": 261.278
-  },
-  {
-    "word": "of",
-    "start": 261.318,
-    "end": 261.398
-  },
-  {
-    "word": "light",
-    "start": 261.458,
-    "end": 261.679
-  },
-  {
-    "word": "in",
-    "start": 261.839,
-    "end": 261.899
-  },
-  {
-    "word": "a",
-    "start": 261.939,
-    "end": 261.979
-  },
-  {
-    "word": "glass",
-    "start": 261.999,
-    "end": 262.279
-  },
-  {
-    "word": "prison.",
-    "start": 262.339,
-    "end": 262.6
-  },
-  {
-    "word": "He",
-    "start": 263.12,
-    "end": 263.22
-  },
-  {
-    "word": "was",
-    "start": 263.26,
-    "end": 263.36
-  },
-  {
-    "word": "placed",
-    "start": 263.44,
-    "end": 263.74
-  },
-  {
-    "word": "on",
-    "start": 263.8,
-    "end": 263.88
-  },
-  {
-    "word": "a",
-    "start": 263.921,
-    "end": 263.961
-  },
-  {
-    "word": "shelf,",
-    "start": 264.021,
-    "end": 264.321
-  },
-  {
-    "word": "his",
-    "start": 264.841,
-    "end": 264.981
-  },
-  {
-    "word": "label",
-    "start": 265.041,
-    "end": 265.341
-  },
-  {
-    "word": "freshly",
-    "start": 265.421,
-    "end": 265.761
-  },
-  {
-    "word": "printed",
-    "start": 265.822,
-    "end": 266.142
-  },
-  {
-    "word": "with",
-    "start": 266.242,
-    "end": 266.382
-  },
-  {
-    "word": "the",
-    "start": 266.402,
-    "end": 266.482
-  },
-  {
-    "word": "date",
-    "start": 266.522,
-    "end": 266.762
-  },
-  {
-    "word": "of",
-    "start": 266.822,
-    "end": 266.882
-  },
-  {
-    "word": "his",
-    "start": 266.922,
-    "end": 267.022
-  },
-  {
-    "word": "own",
-    "start": 267.082,
-    "end": 267.202
-  },
-  {
-    "word": "transition",
-    "start": 267.262,
-    "end": 267.763
-  },
-  {
-    "word": "into",
-    "start": 267.823,
-    "end": 268.003
-  },
-  {
-    "word": "silence.",
-    "start": 268.043,
-    "end": 268.423
-  },
-  {
-    "word": "The",
-    "start": 268.943,
-    "end": 269.023
-  },
-  {
-    "word": "faceless",
-    "start": 269.063,
-    "end": 269.483
-  },
-  {
-    "word": "man",
-    "start": 269.523,
-    "end": 269.764
-  },
-  {
-    "word": "turned",
-    "start": 269.824,
-    "end": 270.084
-  },
-  {
-    "word": "to",
-    "start": 270.124,
-    "end": 270.204
-  },
-  {
-    "word": "the",
-    "start": 270.224,
-    "end": 270.304
-  },
-  {
-    "word": "door,",
-    "start": 270.344,
-    "end": 270.604
-  },
-  {
-    "word": "ready",
-    "start": 271.304,
-    "end": 271.525
-  },
-  {
-    "word": "to",
-    "start": 271.565,
-    "end": 271.645
-  },
-  {
-    "word": "greet",
-    "start": 271.685,
-    "end": 271.945
-  },
-  {
-    "word": "the",
-    "start": 272.045,
-    "end": 272.125
-  },
-  {
-    "word": "next",
-    "start": 272.165,
-    "end": 272.365
-  },
-  {
-    "word": "delivery",
-    "start": 272.405,
-    "end": 272.805
-  },
-  {
-    "word": "of",
-    "start": 272.825,
-    "end": 272.885
-  },
-  {
-    "word": "boxes",
-    "start": 272.945,
-    "end": 273.345
-  },
-  {
-    "word": "that",
-    "start": 273.446,
-    "end": 273.586
-  },
-  {
-    "word": "would",
-    "start": 273.606,
-    "end": 273.746
-  },
-  {
-    "word": "arrive",
-    "start": 273.786,
-    "end": 274.146
-  },
-  {
-    "word": "in",
-    "start": 274.186,
-    "end": 274.246
-  },
-  {
-    "word": "the",
-    "start": 274.266,
-    "end": 274.346
-  },
-  {
-    "word": "morning.",
-    "start": 274.366,
-    "end": 274.646
-  },
-  {
-    "word": "The",
-    "start": 275.086,
-    "end": 275.186
-  },
-  {
-    "word": "basement",
-    "start": 275.206,
-    "end": 275.567
-  },
-  {
-    "word": "was",
-    "start": 275.607,
-    "end": 275.707
-  },
-  {
-    "word": "quiet",
-    "start": 275.767,
-    "end": 276.067
-  },
-  {
-    "word": "again.",
-    "start": 276.107,
-    "end": 276.367
-  },
-  {
-    "word": "The",
-    "start": 276.967,
-    "end": 277.067
-  },
-  {
-    "word": "only",
-    "start": 277.168,
-    "end": 277.368
-  },
-  {
-    "word": "sound",
-    "start": 277.428,
-    "end": 277.708
-  },
-  {
-    "word": "the",
-    "start": 277.748,
-    "end": 277.828
-  },
-  {
-    "word": "steady,",
-    "start": 277.868,
-    "end": 278.208
-  },
-  {
-    "word": "rhythmic",
-    "start": 278.548,
-    "end": 278.868
-  },
-  {
-    "word": "dripping",
-    "start": 278.928,
-    "end": 279.269
-  },
-  {
-    "word": "of",
-    "start": 279.369,
-    "end": 279.429
-  },
-  {
-    "word": "something",
-    "start": 279.489,
-    "end": 279.789
-  },
-  {
-    "word": "unseen.",
-    "start": 279.889,
-    "end": 280.349
-  },
-  {
-    "word": "Elias",
-    "start": 280.849,
-    "end": 281.27
-  },
-  {
-    "word": "watched",
-    "start": 281.33,
-    "end": 281.65
-  },
-  {
-    "word": "from",
-    "start": 281.69,
-    "end": 281.83
-  },
-  {
-    "word": "behind",
-    "start": 281.87,
-    "end": 282.15
-  },
-  {
-    "word": "the",
-    "start": 282.17,
-    "end": 282.23
-  },
-  {
-    "word": "glass,",
-    "start": 282.27,
-    "end": 282.61
-  },
-  {
-    "word": "a",
-    "start": 283.251,
-    "end": 283.291
-  },
-  {
-    "word": "prisoner",
-    "start": 283.331,
-    "end": 283.731
-  },
-  {
-    "word": "in",
-    "start": 283.811,
-    "end": 283.871
-  },
-  {
-    "word": "his",
-    "start": 283.911,
-    "end": 283.991
-  },
-  {
-    "word": "own",
-    "start": 284.071,
-    "end": 284.191
-  },
-  {
-    "word": "archive,",
-    "start": 284.291,
-    "end": 284.712
-  },
-  {
-    "word": "waiting",
-    "start": 285.292,
-    "end": 285.552
-  },
-  {
-    "word": "for",
-    "start": 285.612,
-    "end": 285.712
-  },
-  {
-    "word": "someone",
-    "start": 285.752,
-    "end": 286.012
-  },
-  {
-    "word": "else",
-    "start": 286.052,
-    "end": 286.212
-  },
-  {
-    "word": "to",
-    "start": 286.272,
-    "end": 286.352
-  },
-  {
-    "word": "take",
-    "start": 286.392,
-    "end": 286.552
-  },
-  {
-    "word": "his",
-    "start": 286.593,
-    "end": 286.693
-  },
-  {
-    "word": "place.",
-    "start": 286.733,
-    "end": 286.993
-  },
-  {
-    "word": "He",
-    "start": 287.633,
-    "end": 287.753
-  },
-  {
-    "word": "realized",
-    "start": 287.813,
-    "end": 288.253
-  },
-  {
-    "word": "that",
-    "start": 288.313,
-    "end": 288.454
-  },
-  {
-    "word": "the",
-    "start": 288.474,
-    "end": 288.574
-  },
-  {
-    "word": "agency",
-    "start": 288.654,
-    "end": 289.054
-  },
-  {
-    "word": "was",
-    "start": 289.094,
-    "end": 289.214
-  },
-  {
-    "word": "not",
-    "start": 289.274,
-    "end": 289.414
-  },
-  {
-    "word": "a",
-    "start": 289.454,
-    "end": 289.494
-  },
-  {
-    "word": "business,",
-    "start": 289.534,
-    "end": 289.934
-  },
-  {
-    "word": "but",
-    "start": 290.054,
-    "end": 290.175
-  },
-  {
-    "word": "a",
-    "start": 290.215,
-    "end": 290.235
-  },
-  {
-    "word": "farm,",
-    "start": 290.315,
-    "end": 290.635
-  },
-  {
-    "word": "and",
-    "start": 291.095,
-    "end": 291.195
-  },
-  {
-    "word": "he",
-    "start": 291.235,
-    "end": 291.315
-  },
-  {
-    "word": "had",
-    "start": 291.355,
-    "end": 291.455
-  },
-  {
-    "word": "been",
-    "start": 291.495,
-    "end": 291.635
-  },
-  {
-    "word": "its",
-    "start": 291.695,
-    "end": 291.795
-  },
-  {
-    "word": "most",
-    "start": 291.855,
-    "end": 292.036
-  },
-  {
-    "word": "diligent",
-    "start": 292.116,
-    "end": 292.516
-  },
-  {
-    "word": "harvester.",
-    "start": 292.556,
-    "end": 293.016
-  },
-  {
-    "word": "The",
-    "start": 293.476,
-    "end": 293.556
-  },
-  {
-    "word": "cycle",
-    "start": 293.616,
-    "end": 293.937
-  },
-  {
-    "word": "of",
-    "start": 293.977,
-    "end": 294.037
-  },
-  {
-    "word": "the",
-    "start": 294.077,
-    "end": 294.157
-  },
-  {
-    "word": "archive",
-    "start": 294.237,
-    "end": 294.617
-  },
-  {
-    "word": "was",
-    "start": 294.677,
-    "end": 294.797
-  },
-  {
-    "word": "perfect,",
-    "start": 294.877,
-    "end": 295.297
-  },
-  {
-    "word": "self-sustaining,",
-    "start": 295.818,
-    "end": 296.558
-  },
-  {
-    "word": "and",
-    "start": 297.118,
-    "end": 297.218
-  },
-  {
-    "word": "utterly",
-    "start": 297.339,
-    "end": 297.659
-  },
-  {
-    "word": "devoid",
-    "start": 297.699,
-    "end": 298.079
-  },
-  {
-    "word": "of",
-    "start": 298.099,
-    "end": 298.159
-  },
-  {
-    "word": "mercy.",
-    "start": 298.219,
-    "end": 298.579
-  },
-  {
-    "word": "He",
-    "start": 299.22,
-    "end": 299.3
-  },
-  {
-    "word": "saw",
-    "start": 299.36,
-    "end": 299.56
-  },
-  {
-    "word": "a",
-    "start": 299.58,
-    "end": 299.62
-  },
-  {
-    "word": "new",
-    "start": 299.68,
-    "end": 299.8
-  },
-  {
-    "word": "box",
-    "start": 299.84,
-    "end": 300.12
-  },
-  {
-    "word": "being",
-    "start": 300.18,
-    "end": 300.36
-  },
-  {
-    "word": "carried",
-    "start": 300.4,
-    "end": 300.68
-  },
-  {
-    "word": "down",
-    "start": 300.7,
-    "end": 300.861
-  },
-  {
-    "word": "the",
-    "start": 300.881,
-    "end": 300.941
-  },
-  {
-    "word": "stairs",
-    "start": 301.001,
-    "end": 301.361
-  },
-  {
-    "word": "by",
-    "start": 301.441,
-    "end": 301.561
-  },
-  {
-    "word": "a",
-    "start": 301.601,
-    "end": 301.641
-  },
-  {
-    "word": "young",
-    "start": 301.681,
-    "end": 301.861
-  },
-  {
-    "word": "man",
-    "start": 301.901,
-    "end": 302.121
-  },
-  {
-    "word": "who",
-    "start": 302.201,
-    "end": 302.321
-  },
-  {
-    "word": "looked",
-    "start": 302.341,
-    "end": 302.541
-  },
-  {
-    "word": "remarkably",
-    "start": 302.602,
-    "end": 303.162
-  },
-  {
-    "word": "like",
-    "start": 303.262,
-    "end": 303.402
-  },
-  {
-    "word": "he",
-    "start": 303.422,
-    "end": 303.502
-  },
-  {
-    "word": "had",
-    "start": 303.542,
-    "end": 303.642
-  },
-  {
-    "word": "20",
-    "start": 303.722,
-    "end": 303.902
-  },
-  {
-    "word": "years",
-    "start": 303.922,
-    "end": 304.122
-  },
-  {
-    "word": "ago.",
-    "start": 304.162,
-    "end": 304.363
-  },
-  {
-    "word": "The",
-    "start": 304.783,
-    "end": 304.883
-  },
-  {
-    "word": "young",
-    "start": 304.923,
-    "end": 305.103
-  },
-  {
-    "word": "man",
-    "start": 305.143,
-    "end": 305.383
-  },
-  {
-    "word": "set",
-    "start": 305.443,
-    "end": 305.623
-  },
-  {
-    "word": "the",
-    "start": 305.643,
-    "end": 305.723
-  },
-  {
-    "word": "box",
-    "start": 305.763,
-    "end": 306.023
-  },
-  {
-    "word": "on",
-    "start": 306.063,
-    "end": 306.144
-  },
-  {
-    "word": "the",
-    "start": 306.164,
-    "end": 306.224
-  },
-  {
-    "word": "desk.",
-    "start": 306.264,
-    "end": 306.564
-  },
-  {
-    "word": "His",
-    "start": 307.084,
-    "end": 307.204
-  },
-  {
-    "word": "eyes",
-    "start": 307.344,
-    "end": 307.504
-  },
-  {
-    "word": "bright",
-    "start": 307.584,
-    "end": 307.844
-  },
-  {
-    "word": "with",
-    "start": 307.904,
-    "end": 308.024
-  },
-  {
-    "word": "the",
-    "start": 308.044,
-    "end": 308.124
-  },
-  {
-    "word": "naive",
-    "start": 308.164,
-    "end": 308.505
-  },
-  {
-    "word": "ambition",
-    "start": 308.565,
-    "end": 308.945
-  },
-  {
-    "word": "of",
-    "start": 308.965,
-    "end": 309.025
-  },
-  {
-    "word": "someone",
-    "start": 309.105,
-    "end": 309.405
-  },
-  {
-    "word": "who",
-    "start": 309.445,
-    "end": 309.545
-  },
-  {
-    "word": "believed",
-    "start": 309.585,
-    "end": 309.965
-  },
-  {
-    "word": "he",
-    "start": 310.005,
-    "end": 310.105
-  },
-  {
-    "word": "was",
-    "start": 310.145,
-    "end": 310.285
-  },
-  {
-    "word": "in",
-    "start": 310.365,
-    "end": 310.445
-  },
-  {
-    "word": "control.",
-    "start": 310.505,
-    "end": 310.885
-  },
-  {
-    "word": "Elias",
-    "start": 311.406,
-    "end": 311.786
-  },
-  {
-    "word": "tried",
-    "start": 311.846,
-    "end": 312.066
-  },
-  {
-    "word": "to",
-    "start": 312.086,
-    "end": 312.166
-  },
-  {
-    "word": "warn",
-    "start": 312.206,
-    "end": 312.426
-  },
-  {
-    "word": "him",
-    "start": 312.466,
-    "end": 312.586
-  },
-  {
-    "word": "to",
-    "start": 312.726,
-    "end": 312.826
-  },
-  {
-    "word": "rattle",
-    "start": 312.906,
-    "end": 313.166
-  },
-  {
-    "word": "the",
-    "start": 313.186,
-    "end": 313.246
-  },
-  {
-    "word": "glass,",
-    "start": 313.286,
-    "end": 313.626
-  },
-  {
-    "word": "to",
-    "start": 314.127,
-    "end": 314.247
-  },
-  {
-    "word": "scream",
-    "start": 314.287,
-    "end": 314.647
-  },
-  {
-    "word": "until",
-    "start": 314.687,
-    "end": 314.907
-  },
-  {
-    "word": "the",
-    "start": 314.927,
-    "end": 315.007
-  },
-  {
-    "word": "walls",
-    "start": 315.047,
-    "end": 315.307
-  },
-  {
-    "word": "cracked.",
-    "start": 315.387,
-    "end": 315.707
-  },
-  {
-    "word": "But",
-    "start": 316.247,
-    "end": 316.347
-  },
-  {
-    "word": "he",
-    "start": 316.387,
-    "end": 316.467
-  },
-  {
-    "word": "was",
-    "start": 316.488,
-    "end": 316.588
-  },
-  {
-    "word": "only",
-    "start": 316.668,
-    "end": 316.868
-  },
-  {
-    "word": "a",
-    "start": 316.908,
-    "end": 316.948
-  },
-  {
-    "word": "memory",
-    "start": 316.988,
-    "end": 317.268
-  },
-  {
-    "word": "now.",
-    "start": 317.308,
-    "end": 317.488
-  },
-  {
-    "word": "The",
-    "start": 317.948,
-    "end": 318.048
-  },
-  {
-    "word": "young",
-    "start": 318.088,
-    "end": 318.268
-  },
-  {
-    "word": "man",
-    "start": 318.328,
-    "end": 318.528
-  },
-  {
-    "word": "reached",
-    "start": 318.628,
-    "end": 318.908
-  },
-  {
-    "word": "for",
-    "start": 318.948,
-    "end": 319.048
-  },
-  {
-    "word": "the",
-    "start": 319.068,
-    "end": 319.148
-  },
-  {
-    "word": "wooden",
-    "start": 319.168,
-    "end": 319.429
-  },
-  {
-    "word": "box.",
-    "start": 319.449,
-    "end": 319.769
-  },
-  {
-    "word": "His",
-    "start": 320.349,
-    "end": 320.469
-  },
-  {
-    "word": "fingers",
-    "start": 320.549,
-    "end": 320.849
-  },
-  {
-    "word": "brushing",
-    "start": 320.909,
-    "end": 321.269
-  },
-  {
-    "word": "against",
-    "start": 321.349,
-    "end": 321.589
-  },
-  {
-    "word": "the",
-    "start": 321.629,
-    "end": 321.709
-  },
-  {
-    "word": "weeping",
-    "start": 321.749,
-    "end": 322.03
-  },
-  {
-    "word": "eyes",
-    "start": 322.21,
-    "end": 322.35
-  },
-  {
-    "word": "carved",
-    "start": 322.47,
-    "end": 322.81
-  },
-  {
-    "word": "into",
-    "start": 322.89,
-    "end": 323.03
-  },
-  {
-    "word": "the",
-    "start": 323.07,
-    "end": 323.13
-  },
-  {
-    "word": "lid.",
-    "start": 323.17,
-    "end": 323.37
-  },
-  {
-    "word": "Elias",
-    "start": 323.85,
-    "end": 324.25
-  },
-  {
-    "word": "watched",
-    "start": 324.33,
-    "end": 324.671
-  },
-  {
-    "word": "as",
-    "start": 324.791,
-    "end": 324.891
-  },
-  {
-    "word": "the",
-    "start": 324.931,
-    "end": 325.011
-  },
-  {
-    "word": "cycle",
-    "start": 325.071,
-    "end": 325.371
-  },
-  {
-    "word": "began",
-    "start": 325.411,
-    "end": 325.691
-  },
-  {
-    "word": "anew.",
-    "start": 325.731,
-    "end": 325.991
-  },
-  {
-    "word": "The",
-    "start": 326.631,
-    "end": 326.731
-  },
-  {
-    "word": "trap",
-    "start": 326.771,
-    "end": 327.031
-  },
-  {
-    "word": "resetting",
-    "start": 327.091,
-    "end": 327.492
-  },
-  {
-    "word": "itself",
-    "start": 327.552,
-    "end": 327.872
-  },
-  {
-    "word": "with",
-    "start": 327.972,
-    "end": 328.092
-  },
-  {
-    "word": "the",
-    "start": 328.112,
-    "end": 328.192
-  },
-  {
-    "word": "precision",
-    "start": 328.212,
-    "end": 328.672
-  },
-  {
-    "word": "of",
-    "start": 328.732,
-    "end": 328.792
-  },
-  {
-    "word": "a",
-    "start": 328.832,
-    "end": 328.852
-  },
-  {
-    "word": "clockwork",
-    "start": 328.912,
-    "end": 329.352
-  },
-  {
-    "word": "machine.",
-    "start": 329.392,
-    "end": 329.732
-  },
-  {
-    "word": "There",
-    "start": 330.173,
-    "end": 330.293
-  },
-  {
-    "word": "was",
-    "start": 330.313,
-    "end": 330.413
-  },
-  {
-    "word": "no",
-    "start": 330.453,
-    "end": 330.573
-  },
-  {
-    "word": "escape.",
-    "start": 330.653,
-    "end": 331.033
-  },
-  {
-    "word": "Only",
-    "start": 331.493,
-    "end": 331.693
-  },
-  {
-    "word": "the",
-    "start": 331.733,
-    "end": 331.813
-  },
-  {
-    "word": "endless",
-    "start": 331.913,
-    "end": 332.213
-  },
-  {
-    "word": "cold",
-    "start": 332.393,
-    "end": 332.673
-  },
-  {
-    "word": "accumulation",
-    "start": 332.714,
-    "end": 333.274
-  },
-  {
-    "word": "of",
-    "start": 333.314,
-    "end": 333.354
-  },
-  {
-    "word": "things",
-    "start": 333.414,
-    "end": 333.654
-  },
-  {
-    "word": "left",
-    "start": 333.774,
-    "end": 333.974
-  },
-  {
-    "word": "behind",
-    "start": 334.074,
-    "end": 334.434
-  },
-  {
-    "word": "by",
-    "start": 334.514,
-    "end": 334.614
-  },
-  {
-    "word": "those",
-    "start": 334.654,
-    "end": 334.874
-  },
-  {
-    "word": "who",
-    "start": 334.914,
-    "end": 335.034
-  },
-  {
-    "word": "never",
-    "start": 335.094,
-    "end": 335.294
-  },
-  {
-    "word": "knew",
-    "start": 335.354,
-    "end": 335.515
-  },
-  {
-    "word": "they",
-    "start": 335.575,
-    "end": 335.675
-  },
-  {
-    "word": "were",
-    "start": 335.695,
-    "end": 335.815
-  },
-  {
-    "word": "being",
-    "start": 335.835,
-    "end": 336.015
-  },
-  {
-    "word": "watched.",
-    "start": 336.055,
-    "end": 336.375
-  },
-  {
-    "word": "The",
-    "start": 336.835,
-    "end": 336.935
-  },
-  {
-    "word": "lights",
-    "start": 336.995,
-    "end": 337.235
-  },
-  {
-    "word": "in",
-    "start": 337.295,
-    "end": 337.355
-  },
-  {
-    "word": "the",
-    "start": 337.375,
-    "end": 337.475
-  },
-  {
-    "word": "office",
-    "start": 337.555,
-    "end": 337.835
-  },
-  {
-    "word": "flickered",
-    "start": 337.935,
-    "end": 338.236
-  },
-  {
-    "word": "once,",
-    "start": 338.356,
-    "end": 338.536
-  },
-  {
-    "word": "twice,",
-    "start": 339.116,
-    "end": 339.436
-  },
-  {
-    "word": "and",
-    "start": 340.056,
-    "end": 340.136
-  },
-  {
-    "word": "then",
-    "start": 340.156,
-    "end": 340.296
-  },
-  {
-    "word": "settled",
-    "start": 340.376,
-    "end": 340.696
-  },
-  {
-    "word": "into",
-    "start": 340.756,
-    "end": 340.937
-  },
-  {
-    "word": "a",
-    "start": 340.977,
-    "end": 341.017
-  },
-  {
-    "word": "steady,",
-    "start": 341.077,
-    "end": 341.417
-  },
-  {
-    "word": "dim",
-    "start": 341.857,
-    "end": 342.097
-  },
-  {
-    "word": "glow.",
-    "start": 342.137,
-    "end": 342.437
-  },
-  {
-    "word": "The",
-    "start": 342.877,
-    "end": 342.977
-  },
-  {
-    "word": "young",
-    "start": 342.997,
-    "end": 343.197
-  },
-  {
-    "word": "man",
-    "start": 343.237,
-    "end": 343.477
-  },
-  {
-    "word": "opened",
-    "start": 343.638,
-    "end": 343.838
-  },
-  {
-    "word": "the",
-    "start": 343.858,
-    "end": 343.938
-  },
-  {
-    "word": "box,",
-    "start": 343.978,
-    "end": 344.258
-  },
-  {
-    "word": "and",
-    "start": 344.838,
-    "end": 344.938
-  },
-  {
-    "word": "the",
-    "start": 344.958,
-    "end": 345.038
-  },
-  {
-    "word": "shimmer",
-    "start": 345.098,
-    "end": 345.418
-  },
-  {
-    "word": "of",
-    "start": 345.478,
-    "end": 345.538
-  },
-  {
-    "word": "the",
-    "start": 345.578,
-    "end": 345.638
-  },
-  {
-    "word": "silver",
-    "start": 345.698,
-    "end": 346.018
-  },
-  {
-    "word": "liquid",
-    "start": 346.058,
-    "end": 346.379
-  },
-  {
-    "word": "reflected",
-    "start": 346.459,
-    "end": 346.939
-  },
-  {
-    "word": "in",
-    "start": 347.019,
-    "end": 347.079
-  },
-  {
-    "word": "his",
-    "start": 347.119,
-    "end": 347.219
-  },
-  {
-    "word": "hopeful,",
-    "start": 347.259,
-    "end": 347.639
-  },
-  {
-    "word": "unsuspecting",
-    "start": 348.199,
-    "end": 348.839
-  },
-  {
-    "word": "eyes.",
-    "start": 349.0,
-    "end": 349.16
-  },
-  {
-    "word": "Elias",
-    "start": 349.74,
-    "end": 350.18
-  },
-  {
-    "word": "felt",
-    "start": 350.24,
-    "end": 350.46
-  },
-  {
-    "word": "his",
-    "start": 350.5,
-    "end": 350.6
-  },
-  {
-    "word": "consciousness",
-    "start": 350.66,
-    "end": 351.24
-  },
-  {
-    "word": "fade",
-    "start": 351.32,
-    "end": 351.621
-  },
-  {
-    "word": "into",
-    "start": 351.681,
-    "end": 351.841
-  },
-  {
-    "word": "the",
-    "start": 351.861,
-    "end": 351.941
-  },
-  {
-    "word": "background.",
-    "start": 351.961,
-    "end": 352.421
-  },
-  {
-    "word": "becoming",
-    "start": 353.001,
-    "end": 353.341
-  },
-  {
-    "word": "just",
-    "start": 353.401,
-    "end": 353.581
-  },
-  {
-    "word": "another",
-    "start": 353.642,
-    "end": 353.942
-  },
-  {
-    "word": "layer",
-    "start": 354.002,
-    "end": 354.282
-  },
-  {
-    "word": "of",
-    "start": 354.342,
-    "end": 354.402
-  },
-  {
-    "word": "dust",
-    "start": 354.462,
-    "end": 354.742
-  },
-  {
-    "word": "in",
-    "start": 354.842,
-    "end": 354.902
-  },
-  {
-    "word": "the",
-    "start": 354.923,
-    "end": 355.023
-  },
-  {
-    "word": "archive.",
-    "start": 355.083,
-    "end": 355.483
-  },
-  {
-    "word": "He",
-    "start": 355.983,
-    "end": 356.063
-  },
-  {
-    "word": "was",
-    "start": 356.103,
-    "end": 356.203
-  },
-  {
-    "word": "no",
-    "start": 356.264,
-    "end": 356.364
-  },
-  {
-    "word": "longer",
-    "start": 356.404,
-    "end": 356.724
-  },
-  {
-    "word": "a",
-    "start": 356.764,
-    "end": 356.784
-  },
-  {
-    "word": "man,",
-    "start": 356.844,
-    "end": 357.104
-  },
-  {
-    "word": "but",
-    "start": 357.645,
-    "end": 357.765
-  },
-  {
-    "word": "a",
-    "start": 357.805,
-    "end": 357.825
-  },
-  {
-    "word": "record,",
-    "start": 357.905,
-    "end": 358.265
-  },
-  {
-    "word": "a",
-    "start": 358.825,
-    "end": 358.865
-  },
-  {
-    "word": "footnote",
-    "start": 358.926,
-    "end": 359.346
-  },
-  {
-    "word": "in",
-    "start": 359.426,
-    "end": 359.486
-  },
-  {
-    "word": "the",
-    "start": 359.506,
-    "end": 359.586
-  },
-  {
-    "word": "history",
-    "start": 359.626,
-    "end": 360.006
-  },
-  {
-    "word": "of",
-    "start": 360.066,
-    "end": 360.126
-  },
-  {
-    "word": "a",
-    "start": 360.166,
-    "end": 360.206
-  },
-  {
-    "word": "hunger",
-    "start": 360.247,
-    "end": 360.567
-  },
-  {
-    "word": "that",
-    "start": 360.647,
-    "end": 360.787
-  },
-  {
-    "word": "would",
-    "start": 360.807,
-    "end": 360.947
-  },
-  {
-    "word": "never",
-    "start": 361.007,
-    "end": 361.207
-  },
-  {
-    "word": "be",
-    "start": 361.247,
-    "end": 361.347
-  },
-  {
-    "word": "satisfied.",
-    "start": 361.387,
-    "end": 361.968
-  },
-  {
-    "word": "The",
-    "start": 362.388,
-    "end": 362.488
-  },
-  {
-    "word": "room",
-    "start": 362.528,
-    "end": 362.768
-  },
-  {
-    "word": "waited",
-    "start": 362.868,
-    "end": 363.149
-  },
-  {
-    "word": "for",
-    "start": 363.209,
-    "end": 363.309
-  },
-  {
-    "word": "the",
-    "start": 363.329,
-    "end": 363.409
-  },
-  {
-    "word": "next",
-    "start": 363.449,
-    "end": 363.629
-  },
-  {
-    "word": "harvest,",
-    "start": 363.689,
-    "end": 364.069
-  },
-  {
-    "word": "silent",
-    "start": 364.67,
-    "end": 365.07
-  },
-  {
-    "word": "and",
-    "start": 365.17,
-    "end": 365.25
-  },
-  {
-    "word": "patient",
-    "start": 365.31,
-    "end": 365.731
-  },
-  {
-    "word": "in",
-    "start": 365.811,
-    "end": 365.871
-  },
-  {
     "word": "the",
-    "start": 365.911,
-    "end": 365.991
+    "start": 10.157,
+    "end": 10.217
   },
   {
-    "word": "dark.",
-    "start": 366.011,
-    "end": 366.291
+    "word": "window.",
+    "start": 10.237,
+    "end": 10.457
   },
   {
     "word": "Outside,",
-    "start": 366.831,
-    "end": 367.332
+    "start": 10.897,
+    "end": 11.297
   },
   {
     "word": "the",
-    "start": 367.892,
-    "end": 367.992
+    "start": 11.397,
+    "end": 11.478
   },
   {
     "word": "rain",
-    "start": 368.052,
-    "end": 368.293
+    "start": 11.518,
+    "end": 11.698
   },
   {
-    "word": "continued",
-    "start": 368.353,
-    "end": 368.793
+    "word": "poured",
+    "start": 11.758,
+    "end": 11.978
   },
   {
-    "word": "to",
-    "start": 368.813,
-    "end": 368.873
-  },
-  {
-    "word": "fall,",
-    "start": 368.933,
-    "end": 369.233
-  },
-  {
-    "word": "washing",
-    "start": 369.894,
-    "end": 370.254
-  },
-  {
-    "word": "away",
-    "start": 370.294,
-    "end": 370.514
-  },
-  {
-    "word": "the",
-    "start": 370.574,
-    "end": 370.654
-  },
-  {
-    "word": "footprints",
-    "start": 370.694,
-    "end": 371.155
-  },
-  {
-    "word": "of",
-    "start": 371.195,
-    "end": 371.255
-  },
-  {
-    "word": "the",
-    "start": 371.295,
-    "end": 371.375
-  },
-  {
-    "word": "living",
-    "start": 371.415,
-    "end": 371.715
-  },
-  {
-    "word": "as",
-    "start": 371.895,
-    "end": 371.955
-  },
-  {
-    "word": "if",
-    "start": 372.035,
-    "end": 372.095
-  },
-  {
-    "word": "they",
-    "start": 372.135,
-    "end": 372.256
-  },
-  {
-    "word": "had",
-    "start": 372.276,
-    "end": 372.396
-  },
-  {
-    "word": "never",
-    "start": 372.456,
-    "end": 372.636
-  },
-  {
-    "word": "existed.",
-    "start": 372.716,
-    "end": 373.156
-  },
-  {
-    "word": "The",
-    "start": 373.557,
-    "end": 373.657
-  },
-  {
-    "word": "archive",
-    "start": 373.737,
-    "end": 374.097
-  },
-  {
-    "word": "remained.",
-    "start": 374.137,
-    "end": 374.537
-  },
-  {
-    "word": "A",
-    "start": 375.138,
-    "end": 375.178
-  },
-  {
-    "word": "monument",
-    "start": 375.258,
-    "end": 375.678
-  },
-  {
-    "word": "to",
-    "start": 375.698,
-    "end": 375.778
-  },
-  {
-    "word": "the",
-    "start": 375.798,
-    "end": 375.878
-  },
-  {
-    "word": "forgotten.",
-    "start": 375.918,
-    "end": 376.339
-  },
-  {
-    "word": "Growing",
-    "start": 376.919,
-    "end": 377.22
-  },
-  {
-    "word": "larger",
-    "start": 377.281,
-    "end": 377.642
-  },
-  {
-    "word": "with",
-    "start": 377.702,
-    "end": 377.842
-  },
-  {
-    "word": "every",
-    "start": 377.983,
-    "end": 378.184
-  },
-  {
-    "word": "passing",
-    "start": 378.224,
-    "end": 378.585
-  },
-  {
-    "word": "second,",
-    "start": 378.645,
-    "end": 378.986
+    "word": "heavily",
+    "start": 12.018,
+    "end": 12.298
   },
   {
     "word": "and",
-    "start": 379.428,
-    "end": 379.528
+    "start": 12.398,
+    "end": 12.478
+  },
+  {
+    "word": "the",
+    "start": 12.498,
+    "end": 12.578
+  },
+  {
+    "word": "street",
+    "start": 12.618,
+    "end": 12.838
+  },
+  {
+    "word": "lights",
+    "start": 12.858,
+    "end": 13.038
+  },
+  {
+    "word": "flickered",
+    "start": 13.078,
+    "end": 13.379
   },
   {
     "word": "in",
-    "start": 379.568,
-    "end": 379.628
+    "start": 13.479,
+    "end": 13.539
   },
   {
     "word": "the",
-    "start": 379.648,
-    "end": 379.729
+    "start": 13.559,
+    "end": 13.619
   },
   {
-    "word": "silence,",
-    "start": 379.769,
-    "end": 380.21
+    "word": "distance.",
+    "start": 13.639,
+    "end": 13.959
+  },
+  {
+    "word": "Then",
+    "start": 14.439,
+    "end": 14.559
+  },
+  {
+    "word": "came",
+    "start": 14.619,
+    "end": 14.759
+  },
+  {
+    "word": "another",
+    "start": 14.799,
+    "end": 15.02
+  },
+  {
+    "word": "three",
+    "start": 15.06,
+    "end": 15.2
+  },
+  {
+    "word": "knocks.",
+    "start": 15.22,
+    "end": 15.48
+  },
+  {
+    "word": "Knock.",
+    "start": 15.98,
+    "end": 16.2
+  },
+  {
+    "word": "Knock.",
+    "start": 16.661,
+    "end": 16.881
+  },
+  {
+    "word": "Knock.",
+    "start": 17.321,
+    "end": 17.561
+  },
+  {
+    "word": "His",
+    "start": 18.002,
+    "end": 18.102
+  },
+  {
+    "word": "phone",
+    "start": 18.142,
+    "end": 18.342
+  },
+  {
+    "word": "vibrated.",
+    "start": 18.362,
+    "end": 18.762
+  },
+  {
+    "word": "A",
+    "start": 19.203,
+    "end": 19.243
+  },
+  {
+    "word": "message",
+    "start": 19.283,
+    "end": 19.543
+  },
+  {
+    "word": "from",
+    "start": 19.563,
+    "end": 19.683
+  },
+  {
+    "word": "his",
+    "start": 19.723,
+    "end": 19.803
+  },
+  {
+    "word": "mother,",
+    "start": 19.843,
+    "end": 20.064
+  },
+  {
+    "word": "Daniel,",
+    "start": 20.284,
+    "end": 20.624
+  },
+  {
+    "word": "are",
+    "start": 20.744,
+    "end": 20.844
+  },
+  {
+    "word": "you",
+    "start": 20.864,
+    "end": 20.964
+  },
+  {
+    "word": "awake?",
+    "start": 21.004,
+    "end": 21.245
+  },
+  {
+    "word": "He",
+    "start": 21.685,
+    "end": 21.785
+  },
+  {
+    "word": "typed",
+    "start": 21.805,
+    "end": 22.045
+  },
+  {
+    "word": "yes.",
+    "start": 22.085,
+    "end": 22.325
+  },
+  {
+    "word": "Why?",
+    "start": 22.826,
+    "end": 23.046
+  },
+  {
+    "word": "Her",
+    "start": 23.486,
+    "end": 23.586
+  },
+  {
+    "word": "reply",
+    "start": 23.626,
+    "end": 23.867
+  },
+  {
+    "word": "came",
+    "start": 23.907,
+    "end": 24.027
+  },
+  {
+    "word": "immediately.",
+    "start": 24.067,
+    "end": 24.507
+  },
+  {
+    "word": "Don't",
+    "start": 24.587,
+    "end": 24.707
+  },
+  {
+    "word": "look",
+    "start": 24.727,
+    "end": 24.868
+  },
+  {
+    "word": "outside",
+    "start": 24.928,
+    "end": 25.248
+  },
+  {
+    "word": "your",
+    "start": 25.268,
+    "end": 25.388
+  },
+  {
+    "word": "window.",
+    "start": 25.408,
+    "end": 25.668
+  },
+  {
+    "word": "Whatever",
+    "start": 26.069,
+    "end": 26.349
+  },
+  {
+    "word": "happens,",
+    "start": 26.389,
+    "end": 26.709
+  },
+  {
+    "word": "don't",
+    "start": 26.769,
+    "end": 26.909
+  },
+  {
+    "word": "look.",
+    "start": 26.929,
+    "end": 27.069
+  },
+  {
+    "word": "Daniel's",
+    "start": 27.49,
+    "end": 27.83
+  },
+  {
+    "word": "heart",
+    "start": 27.87,
+    "end": 28.03
+  },
+  {
+    "word": "began",
+    "start": 28.05,
+    "end": 28.33
+  },
+  {
+    "word": "racing.",
+    "start": 28.39,
+    "end": 28.691
+  },
+  {
+    "word": "Before",
+    "start": 29.091,
+    "end": 29.371
+  },
+  {
+    "word": "he",
+    "start": 29.391,
+    "end": 29.451
+  },
+  {
+    "word": "could",
+    "start": 29.491,
+    "end": 29.612
+  },
+  {
+    "word": "respond,",
+    "start": 29.652,
+    "end": 30.032
+  },
+  {
+    "word": "another",
+    "start": 30.132,
+    "end": 30.352
+  },
+  {
+    "word": "message",
+    "start": 30.392,
+    "end": 30.652
+  },
+  {
+    "word": "arrived.",
+    "start": 30.692,
+    "end": 30.993
+  },
+  {
+    "word": "I'm",
+    "start": 31.113,
+    "end": 31.213
+  },
+  {
+    "word": "serious.",
+    "start": 31.253,
+    "end": 31.593
+  },
+  {
+    "word": "I'm",
+    "start": 32.094,
+    "end": 32.194
+  },
+  {
+    "word": "downstairs.",
+    "start": 32.214,
+    "end": 32.654
+  },
+  {
+    "word": "I",
+    "start": 33.154,
+    "end": 33.195
+  },
+  {
+    "word": "can",
+    "start": 33.215,
+    "end": 33.335
+  },
+  {
+    "word": "hear",
+    "start": 33.355,
+    "end": 33.495
+  },
+  {
+    "word": "someone",
+    "start": 33.535,
+    "end": 33.775
+  },
+  {
+    "word": "knocking",
+    "start": 33.795,
+    "end": 34.055
+  },
+  {
+    "word": "on",
+    "start": 34.115,
+    "end": 34.175
+  },
+  {
+    "word": "your",
+    "start": 34.195,
+    "end": 34.295
+  },
+  {
+    "word": "window.",
+    "start": 34.315,
+    "end": 34.556
+  },
+  {
+    "word": "He",
+    "start": 34.976,
+    "end": 35.076
+  },
+  {
+    "word": "stared",
+    "start": 35.096,
+    "end": 35.316
+  },
+  {
+    "word": "at",
+    "start": 35.336,
+    "end": 35.376
   },
   {
     "word": "the",
-    "start": 380.692,
-    "end": 380.792
+    "start": 35.396,
+    "end": 35.476
   },
   {
-    "word": "voices",
-    "start": 380.852,
-    "end": 381.193
+    "word": "message.",
+    "start": 35.496,
+    "end": 35.757
   },
   {
-    "word": "of",
-    "start": 381.254,
-    "end": 381.294
+    "word": "His",
+    "start": 36.237,
+    "end": 36.337
   },
   {
-    "word": "the",
-    "start": 381.334,
-    "end": 381.394
+    "word": "mother",
+    "start": 36.377,
+    "end": 36.537
   },
   {
-    "word": "past",
-    "start": 381.434,
-    "end": 381.775
+    "word": "was",
+    "start": 36.557,
+    "end": 36.657
   },
   {
-    "word": "continue",
-    "start": 381.836,
-    "end": 382.257
+    "word": "downstairs?",
+    "start": 36.677,
+    "end": 37.137
   },
   {
-    "word": "to",
-    "start": 382.297,
-    "end": 382.357
-  },
-  {
-    "word": "whisper,",
-    "start": 382.397,
-    "end": 382.739
-  },
-  {
-    "word": "waiting",
-    "start": 383.401,
-    "end": 383.682
-  },
-  {
-    "word": "for",
-    "start": 383.722,
-    "end": 383.842
-  },
-  {
-    "word": "a",
-    "start": 383.882,
-    "end": 383.922
-  },
-  {
-    "word": "listener",
-    "start": 383.963,
-    "end": 384.304
+    "word": "Then",
+    "start": 37.637,
+    "end": 37.797
   },
   {
     "word": "who",
-    "start": 384.424,
-    "end": 384.524
+    "start": 37.837,
+    "end": 37.937
   },
   {
-    "word": "would",
-    "start": 384.544,
-    "end": 384.705
+    "word": "had",
+    "start": 37.957,
+    "end": 38.037
   },
   {
-    "word": "never",
-    "start": 384.745,
-    "end": 384.926
+    "word": "been",
+    "start": 38.057,
+    "end": 38.157
   },
   {
-    "word": "come.",
-    "start": 385.006,
-    "end": 385.207
+    "word": "knocking?",
+    "start": 38.177,
+    "end": 38.438
+  },
+  {
+    "word": "Suddenly,",
+    "start": 38.938,
+    "end": 39.278
+  },
+  {
+    "word": "his",
+    "start": 39.338,
+    "end": 39.438
+  },
+  {
+    "word": "bedroom",
+    "start": 39.498,
+    "end": 39.798
+  },
+  {
+    "word": "door",
+    "start": 39.858,
+    "end": 40.038
+  },
+  {
+    "word": "creaked",
+    "start": 40.118,
+    "end": 40.358
+  },
+  {
+    "word": "open.",
+    "start": 40.418,
+    "end": 40.598
+  },
+  {
+    "word": "His",
+    "start": 41.038,
+    "end": 41.158
+  },
+  {
+    "word": "mother",
+    "start": 41.198,
+    "end": 41.398
+  },
+  {
+    "word": "stood",
+    "start": 41.438,
+    "end": 41.618
+  },
+  {
+    "word": "there",
+    "start": 41.638,
+    "end": 41.798
+  },
+  {
+    "word": "holding",
+    "start": 41.898,
+    "end": 42.138
+  },
+  {
+    "word": "a",
+    "start": 42.178,
+    "end": 42.198
+  },
+  {
+    "word": "candle.",
+    "start": 42.238,
+    "end": 42.518
+  },
+  {
+    "word": "Daniel,",
+    "start": 42.939,
+    "end": 43.279
+  },
+  {
+    "word": "she",
+    "start": 43.359,
+    "end": 43.459
+  },
+  {
+    "word": "whispered,",
+    "start": 43.499,
+    "end": 43.819
+  },
+  {
+    "word": "come",
+    "start": 44.239,
+    "end": 44.359
+  },
+  {
+    "word": "downstairs.",
+    "start": 44.379,
+    "end": 44.819
+  },
+  {
+    "word": "He",
+    "start": 45.299,
+    "end": 45.379
+  },
+  {
+    "word": "couldn't",
+    "start": 45.399,
+    "end": 45.619
+  },
+  {
+    "word": "move.",
+    "start": 45.639,
+    "end": 45.839
+  },
+  {
+    "word": "His",
+    "start": 46.299,
+    "end": 46.399
+  },
+  {
+    "word": "phone",
+    "start": 46.459,
+    "end": 46.659
+  },
+  {
+    "word": "vibrated",
+    "start": 46.699,
+    "end": 47.099
+  },
+  {
+    "word": "again.",
+    "start": 47.139,
+    "end": 47.34
+  },
+  {
+    "word": "Another",
+    "start": 47.84,
+    "end": 48.08
+  },
+  {
+    "word": "message",
+    "start": 48.12,
+    "end": 48.4
+  },
+  {
+    "word": "from",
+    "start": 48.42,
+    "end": 48.54
+  },
+  {
+    "word": "his",
+    "start": 48.58,
+    "end": 48.66
+  },
+  {
+    "word": "mother,",
+    "start": 48.72,
+    "end": 48.96
+  },
+  {
+    "word": "don't",
+    "start": 49.06,
+    "end": 49.22
+  },
+  {
+    "word": "trust",
+    "start": 49.24,
+    "end": 49.42
+  },
+  {
+    "word": "the",
+    "start": 49.46,
+    "end": 49.52
+  },
+  {
+    "word": "woman",
+    "start": 49.56,
+    "end": 49.76
+  },
+  {
+    "word": "who",
+    "start": 49.8,
+    "end": 49.92
+  },
+  {
+    "word": "just",
+    "start": 49.96,
+    "end": 50.12
+  },
+  {
+    "word": "entered",
+    "start": 50.16,
+    "end": 50.36
+  },
+  {
+    "word": "your",
+    "start": 50.38,
+    "end": 50.5
+  },
+  {
+    "word": "room.",
+    "start": 50.52,
+    "end": 50.7
+  },
+  {
+    "word": "Daniel",
+    "start": 51.1,
+    "end": 51.38
+  },
+  {
+    "word": "slowly",
+    "start": 51.42,
+    "end": 51.721
+  },
+  {
+    "word": "raised",
+    "start": 51.781,
+    "end": 52.001
+  },
+  {
+    "word": "his",
+    "start": 52.021,
+    "end": 52.121
+  },
+  {
+    "word": "eyes.",
+    "start": 52.221,
+    "end": 52.361
+  },
+  {
+    "word": "The",
+    "start": 52.841,
+    "end": 52.941
+  },
+  {
+    "word": "woman",
+    "start": 52.961,
+    "end": 53.161
+  },
+  {
+    "word": "standing",
+    "start": 53.201,
+    "end": 53.501
+  },
+  {
+    "word": "by",
+    "start": 53.541,
+    "end": 53.661
+  },
+  {
+    "word": "his",
+    "start": 53.701,
+    "end": 53.801
+  },
+  {
+    "word": "door",
+    "start": 53.841,
+    "end": 54.061
+  },
+  {
+    "word": "was",
+    "start": 54.121,
+    "end": 54.221
+  },
+  {
+    "word": "smiling.",
+    "start": 54.241,
+    "end": 54.601
+  },
+  {
+    "word": "But",
+    "start": 55.001,
+    "end": 55.081
+  },
+  {
+    "word": "the",
+    "start": 55.101,
+    "end": 55.181
+  },
+  {
+    "word": "candle",
+    "start": 55.221,
+    "end": 55.501
+  },
+  {
+    "word": "light",
+    "start": 55.521,
+    "end": 55.641
+  },
+  {
+    "word": "revealed",
+    "start": 55.681,
+    "end": 55.981
+  },
+  {
+    "word": "something",
+    "start": 56.022,
+    "end": 56.282
+  },
+  {
+    "word": "strange.",
+    "start": 56.322,
+    "end": 56.642
+  },
+  {
+    "word": "Her",
+    "start": 57.102,
+    "end": 57.202
+  },
+  {
+    "word": "shadow",
+    "start": 57.242,
+    "end": 57.502
+  },
+  {
+    "word": "wasn't",
+    "start": 57.542,
+    "end": 57.722
+  },
+  {
+    "word": "facing",
+    "start": 57.762,
+    "end": 58.042
+  },
+  {
+    "word": "the",
+    "start": 58.082,
+    "end": 58.162
+  },
+  {
+    "word": "same",
+    "start": 58.202,
+    "end": 58.402
+  },
+  {
+    "word": "direction",
+    "start": 58.442,
+    "end": 58.842
+  },
+  {
+    "word": "as",
+    "start": 58.922,
+    "end": 58.982
+  },
+  {
+    "word": "her",
+    "start": 59.022,
+    "end": 59.102
+  },
+  {
+    "word": "body.",
+    "start": 59.142,
+    "end": 59.382
+  },
+  {
+    "word": "Then",
+    "start": 59.802,
+    "end": 59.942
+  },
+  {
+    "word": "she",
+    "start": 59.982,
+    "end": 60.082
+  },
+  {
+    "word": "spoke.",
+    "start": 60.142,
+    "end": 60.382
+  },
+  {
+    "word": "Daniel,",
+    "start": 60.823,
+    "end": 61.143
+  },
+  {
+    "word": "why",
+    "start": 61.263,
+    "end": 61.363
+  },
+  {
+    "word": "are",
+    "start": 61.403,
+    "end": 61.483
+  },
+  {
+    "word": "you",
+    "start": 61.503,
+    "end": 61.563
+  },
+  {
+    "word": "reading",
+    "start": 61.603,
+    "end": 61.803
+  },
+  {
+    "word": "messages?",
+    "start": 61.823,
+    "end": 62.163
+  },
+  {
+    "word": "His",
+    "start": 62.663,
+    "end": 62.763
+  },
+  {
+    "word": "phone",
+    "start": 62.803,
+    "end": 63.023
+  },
+  {
+    "word": "vibrated",
+    "start": 63.064,
+    "end": 63.464
+  },
+  {
+    "word": "one",
+    "start": 63.584,
+    "end": 63.704
+  },
+  {
+    "word": "final",
+    "start": 63.764,
+    "end": 64.005
+  },
+  {
+    "word": "time.",
+    "start": 64.045,
+    "end": 64.265
+  },
+  {
+    "word": "I'm",
+    "start": 64.665,
+    "end": 64.766
+  },
+  {
+    "word": "outside",
+    "start": 64.806,
+    "end": 65.086
+  },
+  {
+    "word": "your",
+    "start": 65.106,
+    "end": 65.206
+  },
+  {
+    "word": "window.",
+    "start": 65.246,
+    "end": 65.466
+  },
+  {
+    "word": "Please",
+    "start": 65.887,
+    "end": 66.047
+  },
+  {
+    "word": "let",
+    "start": 66.087,
+    "end": 66.187
+  },
+  {
+    "word": "me",
+    "start": 66.207,
+    "end": 66.287
+  },
+  {
+    "word": "in.",
+    "start": 66.347,
+    "end": 66.447
+  },
+  {
+    "word": "Daniel's",
+    "start": 66.868,
+    "end": 67.208
+  },
+  {
+    "word": "blood",
+    "start": 67.228,
+    "end": 67.449
+  },
+  {
+    "word": "turned",
+    "start": 67.509,
+    "end": 67.729
+  },
+  {
+    "word": "cold.",
+    "start": 67.769,
+    "end": 68.009
+  },
+  {
+    "word": "Slowly",
+    "start": 68.47,
+    "end": 68.79
+  },
+  {
+    "word": "he",
+    "start": 68.85,
+    "end": 68.93
+  },
+  {
+    "word": "turned",
+    "start": 68.99,
+    "end": 69.171
+  },
+  {
+    "word": "towards",
+    "start": 69.211,
+    "end": 69.471
+  },
+  {
+    "word": "the",
+    "start": 69.511,
+    "end": 69.591
+  },
+  {
+    "word": "woman.",
+    "start": 69.611,
+    "end": 69.831
+  },
+  {
+    "word": "She",
+    "start": 70.252,
+    "end": 70.352
+  },
+  {
+    "word": "was",
+    "start": 70.372,
+    "end": 70.472
+  },
+  {
+    "word": "still",
+    "start": 70.492,
+    "end": 70.672
+  },
+  {
+    "word": "smiling.",
+    "start": 70.692,
+    "end": 71.033
+  },
+  {
+    "word": "Then",
+    "start": 71.453,
+    "end": 71.573
+  },
+  {
+    "word": "she",
+    "start": 71.613,
+    "end": 71.734
+  },
+  {
+    "word": "whispered,",
+    "start": 71.774,
+    "end": 72.094
+  },
+  {
+    "word": "you",
+    "start": 72.154,
+    "end": 72.254
+  },
+  {
+    "word": "see?",
+    "start": 72.294,
+    "end": 72.474
+  },
+  {
+    "word": "Even",
+    "start": 72.915,
+    "end": 73.055
+  },
+  {
+    "word": "your",
+    "start": 73.075,
+    "end": 73.175
+  },
+  {
+    "word": "mother",
+    "start": 73.215,
+    "end": 73.396
+  },
+  {
+    "word": "knows",
+    "start": 73.416,
+    "end": 73.616
+  },
+  {
+    "word": "I'm",
+    "start": 73.636,
+    "end": 73.756
+  },
+  {
+    "word": "not",
+    "start": 73.796,
+    "end": 73.896
+  },
+  {
+    "word": "supposed",
+    "start": 73.936,
+    "end": 74.237
+  },
+  {
+    "word": "to",
+    "start": 74.257,
+    "end": 74.317
+  },
+  {
+    "word": "come",
+    "start": 74.357,
+    "end": 74.477
+  },
+  {
+    "word": "inside.",
+    "start": 74.497,
+    "end": 74.837
+  },
+  {
+    "word": "The",
+    "start": 75.238,
+    "end": 75.318
+  },
+  {
+    "word": "candle",
+    "start": 75.338,
+    "end": 75.618
+  },
+  {
+    "word": "went",
+    "start": 75.638,
+    "end": 75.778
+  },
+  {
+    "word": "out.",
+    "start": 75.838,
+    "end": 75.939
+  },
+  {
+    "word": "And",
+    "start": 76.379,
+    "end": 76.459
+  },
+  {
+    "word": "from",
+    "start": 76.499,
+    "end": 76.599
+  },
+  {
+    "word": "the",
+    "start": 76.619,
+    "end": 76.679
+  },
+  {
+    "word": "darkness,",
+    "start": 76.719,
+    "end": 77.08
+  },
+  {
+    "word": "Daniel",
+    "start": 77.16,
+    "end": 77.48
+  },
+  {
+    "word": "heard",
+    "start": 77.5,
+    "end": 77.661
+  },
+  {
+    "word": "three",
+    "start": 77.721,
+    "end": 77.901
+  },
+  {
+    "word": "knocks.",
+    "start": 77.921,
+    "end": 78.161
+  },
+  {
+    "word": "Not",
+    "start": 78.682,
+    "end": 78.802
+  },
+  {
+    "word": "on",
+    "start": 78.842,
+    "end": 78.902
+  },
+  {
+    "word": "the",
+    "start": 78.922,
+    "end": 78.982
+  },
+  {
+    "word": "window.",
+    "start": 79.022,
+    "end": 79.262
+  },
+  {
+    "word": "Not",
+    "start": 79.703,
+    "end": 79.803
+  },
+  {
+    "word": "on",
+    "start": 79.843,
+    "end": 79.883
+  },
+  {
+    "word": "the",
+    "start": 79.903,
+    "end": 79.963
+  },
+  {
+    "word": "door.",
+    "start": 80.003,
+    "end": 80.183
+  },
+  {
+    "word": "But",
+    "start": 80.604,
+    "end": 80.704
+  },
+  {
+    "word": "from",
+    "start": 80.724,
+    "end": 80.844
+  },
+  {
+    "word": "inside",
+    "start": 80.884,
+    "end": 81.165
+  },
+  {
+    "word": "his",
+    "start": 81.185,
+    "end": 81.285
+  },
+  {
+    "word": "wardrobe.",
+    "start": 81.345,
+    "end": 81.745
+  },
+  {
+    "word": "Knock.",
+    "start": 82.166,
+    "end": 82.406
+  },
+  {
+    "word": "Knock.",
+    "start": 82.847,
+    "end": 83.087
+  },
+  {
+    "word": "Knock.",
+    "start": 83.527,
+    "end": 83.768
   }
 ]

@@ -1,0 +1,330 @@
+[
+  {
+    "id": 1,
+    "sentence": "At exactly 2:13 a.m., Daniel heard three knocks on his bedroom window.",
+    "start": 0.23,
+    "end": 3.97,
+    "startFrame": 7,
+    "endFrame": 119
+  },
+  {
+    "id": 2,
+    "sentence": "Knock. Knock. Knock.",
+    "start": 3.97,
+    "end": 6.0,
+    "startFrame": 119,
+    "endFrame": 180
+  },
+  {
+    "id": 3,
+    "sentence": "He froze.",
+    "start": 6.0,
+    "end": 6.88,
+    "startFrame": 180,
+    "endFrame": 206
+  },
+  {
+    "id": 4,
+    "sentence": "His bedroom was on the third floor.",
+    "start": 6.88,
+    "end": 8.67,
+    "startFrame": 206,
+    "endFrame": 260
+  },
+  {
+    "id": 5,
+    "sentence": "He slowly sat up and stared at the window.",
+    "start": 8.67,
+    "end": 10.68,
+    "startFrame": 260,
+    "endFrame": 320
+  },
+  {
+    "id": 6,
+    "sentence": "Outside, the rain poured heavily, and the streetlights flickered in the distance.",
+    "start": 10.68,
+    "end": 14.2,
+    "startFrame": 320,
+    "endFrame": 426
+  },
+  {
+    "id": 7,
+    "sentence": "Then came another three knocks.",
+    "start": 14.2,
+    "end": 15.73,
+    "startFrame": 426,
+    "endFrame": 472
+  },
+  {
+    "id": 8,
+    "sentence": "Knock. Knock. Knock.",
+    "start": 15.73,
+    "end": 17.78,
+    "startFrame": 472,
+    "endFrame": 533
+  },
+  {
+    "id": 9,
+    "sentence": "His phone vibrated.",
+    "start": 17.78,
+    "end": 18.98,
+    "startFrame": 533,
+    "endFrame": 569
+  },
+  {
+    "id": 10,
+    "sentence": "A message from his mother: \"Daniel, are you awake?\"",
+    "start": 18.98,
+    "end": 21.46,
+    "startFrame": 569,
+    "endFrame": 644
+  },
+  {
+    "id": 11,
+    "sentence": "He typed, \"Yes. Why?\"",
+    "start": 21.46,
+    "end": 23.27,
+    "startFrame": 644,
+    "endFrame": 698
+  },
+  {
+    "id": 12,
+    "sentence": "Her reply came immediately: \"Don't look outside your window. Whatever happens, don't look.\"",
+    "start": 23.27,
+    "end": 27.28,
+    "startFrame": 698,
+    "endFrame": 818
+  },
+  {
+    "id": 13,
+    "sentence": "Daniel's heart began racing.",
+    "start": 27.28,
+    "end": 28.89,
+    "startFrame": 818,
+    "endFrame": 867
+  },
+  {
+    "id": 14,
+    "sentence": "Before he could respond, another message arrived: \"I'm serious. I'm downstairs. I can hear someone knocking on your window.\"",
+    "start": 28.89,
+    "end": 34.77,
+    "startFrame": 867,
+    "endFrame": 1043
+  },
+  {
+    "id": 15,
+    "sentence": "He stared at the message.",
+    "start": 34.77,
+    "end": 36.0,
+    "startFrame": 1043,
+    "endFrame": 1080
+  },
+  {
+    "id": 16,
+    "sentence": "His mother was downstairs?",
+    "start": 36.0,
+    "end": 37.39,
+    "startFrame": 1080,
+    "endFrame": 1122
+  },
+  {
+    "id": 17,
+    "sentence": "Then who had been knocking?",
+    "start": 37.39,
+    "end": 38.69,
+    "startFrame": 1122,
+    "endFrame": 1161
+  },
+  {
+    "id": 18,
+    "sentence": "Suddenly, his bedroom door creaked open.",
+    "start": 38.69,
+    "end": 40.82,
+    "startFrame": 1161,
+    "endFrame": 1225
+  },
+  {
+    "id": 19,
+    "sentence": "His mother stood there, holding a candle.",
+    "start": 40.82,
+    "end": 42.73,
+    "startFrame": 1225,
+    "endFrame": 1282
+  },
+  {
+    "id": 20,
+    "sentence": "\"Daniel,\" she whispered. \"Come downstairs.\"",
+    "start": 42.73,
+    "end": 45.06,
+    "startFrame": 1282,
+    "endFrame": 1352
+  },
+  {
+    "id": 21,
+    "sentence": "He couldn't move.",
+    "start": 45.06,
+    "end": 46.07,
+    "startFrame": 1352,
+    "endFrame": 1382
+  },
+  {
+    "id": 22,
+    "sentence": "His phone vibrated again.",
+    "start": 46.07,
+    "end": 47.59,
+    "startFrame": 1382,
+    "endFrame": 1428
+  },
+  {
+    "id": 23,
+    "sentence": "Another message from his mother: \"Don't trust the woman who just entered your room.\"",
+    "start": 47.59,
+    "end": 50.9,
+    "startFrame": 1428,
+    "endFrame": 1527
+  },
+  {
+    "id": 24,
+    "sentence": "Daniel slowly raised his eyes.",
+    "start": 50.9,
+    "end": 52.6,
+    "startFrame": 1527,
+    "endFrame": 1578
+  },
+  {
+    "id": 25,
+    "sentence": "The woman standing by his door was smiling.",
+    "start": 52.6,
+    "end": 54.8,
+    "startFrame": 1578,
+    "endFrame": 1644
+  },
+  {
+    "id": 26,
+    "sentence": "But the candlelight revealed something strange.",
+    "start": 54.8,
+    "end": 56.87,
+    "startFrame": 1644,
+    "endFrame": 1706
+  },
+  {
+    "id": 27,
+    "sentence": "Her shadow wasn't facing the same direction as her body.",
+    "start": 56.87,
+    "end": 59.59,
+    "startFrame": 1706,
+    "endFrame": 1788
+  },
+  {
+    "id": 28,
+    "sentence": "Then she spoke.",
+    "start": 59.59,
+    "end": 60.6,
+    "startFrame": 1788,
+    "endFrame": 1818
+  },
+  {
+    "id": 29,
+    "sentence": "\"Daniel, why are you reading messages?\"",
+    "start": 60.6,
+    "end": 62.41,
+    "startFrame": 1818,
+    "endFrame": 1872
+  },
+  {
+    "id": 30,
+    "sentence": "His phone vibrated one final time.",
+    "start": 62.41,
+    "end": 64.47,
+    "startFrame": 1872,
+    "endFrame": 1934
+  },
+  {
+    "id": 31,
+    "sentence": "\"I'm outside your window. PLEASE LET ME IN.\"",
+    "start": 64.47,
+    "end": 66.66,
+    "startFrame": 1934,
+    "endFrame": 2000
+  },
+  {
+    "id": 32,
+    "sentence": "Daniel's blood turned cold.",
+    "start": 66.66,
+    "end": 68.24,
+    "startFrame": 2000,
+    "endFrame": 2047
+  },
+  {
+    "id": 33,
+    "sentence": "Slowly, he turned towards the woman.",
+    "start": 68.24,
+    "end": 70.04,
+    "startFrame": 2047,
+    "endFrame": 2101
+  },
+  {
+    "id": 34,
+    "sentence": "She was still smiling.",
+    "start": 70.04,
+    "end": 71.24,
+    "startFrame": 2101,
+    "endFrame": 2137
+  },
+  {
+    "id": 35,
+    "sentence": "Then she whispered, \"You see? Even your mother knows I'm not supposed to come inside.\"",
+    "start": 71.24,
+    "end": 75.04,
+    "startFrame": 2137,
+    "endFrame": 2251
+  },
+  {
+    "id": 36,
+    "sentence": "The candle went out.",
+    "start": 75.04,
+    "end": 76.16,
+    "startFrame": 2251,
+    "endFrame": 2285
+  },
+  {
+    "id": 37,
+    "sentence": "And from the darkness, Daniel heard three knocks.",
+    "start": 76.16,
+    "end": 78.42,
+    "startFrame": 2285,
+    "endFrame": 2353
+  },
+  {
+    "id": 38,
+    "sentence": "Not on the window.",
+    "start": 78.42,
+    "end": 79.48,
+    "startFrame": 2353,
+    "endFrame": 2384
+  },
+  {
+    "id": 39,
+    "sentence": "Not on the door.",
+    "start": 79.48,
+    "end": 80.39,
+    "startFrame": 2384,
+    "endFrame": 2412
+  },
+  {
+    "id": 40,
+    "sentence": "But from inside his wardrobe.",
+    "start": 80.39,
+    "end": 81.96,
+    "startFrame": 2412,
+    "endFrame": 2459
+  },
+  {
+    "id": 41,
+    "sentence": "Knock. Knock. Knock.",
+    "start": 81.96,
+    "end": 85.77,
+    "startFrame": 2459,
+    "endFrame": 2573
+  }
+]
